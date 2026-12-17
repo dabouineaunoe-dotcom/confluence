@@ -66,6 +66,7 @@ Dans la version artefact Claude, elles sont partagées en temps réel entre les 
 | `data/seed.json` | contenu Confluence importé |
 | `build/build.py` | convertit l'export Confluence en `data/seed.json` et assemble `src/` en `index.html` |
 | `build/icons.json` | icônes (Lucide, licence ISC) |
+| `assets/hero.jpg` | photo de l'accueil (massif alpin vu du ciel, photo Unsplash reprise du thème Minimal Mistakes) |
 | `import/` | export brut Confluence : inventaire, Markdown et métadonnées de chaque page |
 
 ## Mettre à jour

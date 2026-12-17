@@ -263,8 +263,8 @@ h2.sec .more{margin-left:auto;font:600 14px var(--bf)}
 .hrow{display:flex;align-items:center;gap:14px;padding:10px max(3vw,16px) 4px}
 .brand{display:flex;align-items:center;gap:10px;color:#fff;font:800 20px/1 var(--hf);flex:none}
 .brand:hover{text-decoration:none}
-.brand small{font:500 14px var(--bf);opacity:.75}
-.logo{width:34px;height:34px;flex:none}
+.brand b{letter-spacing:-.02em}.brand small{font:700 11.5px/1 var(--bf);background:rgb(255 255 255/.18);padding:4px 7px;border-radius:6px;margin-left:-2px}
+.logo{width:36px;height:36px;flex:none}
 .omni{flex:1;max-width:560px;margin:0 auto;display:flex;align-items:center;gap:10px;height:42px;padding:0 12px 0 14px;border-radius:11px;border:1px solid rgb(255 255 255/.24);background:rgb(255 255 255/.14);color:#fff;font-size:14.5px;text-align:left}
 .omni:hover{background:rgb(255 255 255/.22)}
 .omni span{flex:1;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
@@ -289,7 +289,9 @@ body.editing .edbar{top:56px}
 .row .ri.f,.card .ci.f{color:var(--or)}
 
 /* accueil */
-.hero{background:var(--hd);padding-top:clamp(18px,3vw,38px);padding-bottom:clamp(26px,3.4vw,46px)}
+.hero{background:linear-gradient(90deg,color-mix(in srgb,var(--hd) 94%,transparent) 0%,color-mix(in srgb,var(--hd) 78%,transparent) 45%,color-mix(in srgb,var(--hd) 30%,transparent) 100%),url(assets/hero.jpg) center 40%/cover var(--hd);padding-top:clamp(34px,6vw,84px);padding-bottom:clamp(30px,5vw,68px)}
+.hero h1,.hero .lead{text-shadow:0 1px 14px rgb(0 40 70/.45)}
+.hero .chip{background:rgb(0 50 80/.45);backdrop-filter:blur(6px)}.hero .chip:hover{background:rgb(0 50 80/.65)}
 .hero .wrap{display:block}
 .hero h1{margin:0 0 18px}
 .omni.big{max-width:780px;width:100%;margin:0;height:62px;border-radius:16px;background:#fff;color:#48525c;border:0;font-size:17px;padding:0 16px 0 20px;box-shadow:0 14px 34px rgb(0 30 50/.28)}
@@ -456,7 +458,7 @@ a.kind:hover{text-decoration:none;filter:brightness(.96)}
 <div id="app">
 <header id="hdr">
   <div class="hrow">
-    <a class="brand" href="#home" aria-label="Kirving Wiki, accueil"><svg class="logo" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="11" fill="#fff"/><path d="M13 9v22" stroke="#006ca3" stroke-width="5" stroke-linecap="round"/><path d="M28 9 16.5 20.5 28.5 31" stroke="#006ca3" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none"/><circle cx="30" cy="10" r="4" fill="#c07229"/></svg><b>Kirving</b><small>Wiki</small></a>
+    <a class="brand" href="#home" aria-label="Kirving Wiki, accueil"><svg class="logo" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="10" fill="#fff"/><rect x="8.5" y="8" width="7" height="24" rx="2" fill="#006ca3"/><path d="M18.5 19.6 26.2 8.9a2 2 0 0 1 1.6-.9h4.6a1 1 0 0 1 .8 1.6l-8.6 12.1z" fill="#c07229"/><path d="m21.2 22.9 4.6-6.4 8 13.9a1 1 0 0 1-.9 1.6h-5a2 2 0 0 1-1.7-1z" fill="#006ca3"/></svg><b>Kirving</b><small>wiki</small></a>
     <button class="omni" id="open-pal" type="button"><svg class="i s" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg><span>Rechercher une page, un ticket, un client…</span><kbd>Ctrl K</kbd></button>
     <span class="me" id="me"><span class="dot off"></span><span>Connexion…</span></span>
     <button class="btn o" type="button" data-act="create"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="M12 5v14"/></svg><span class="lb">Créer</span></button>
@@ -465,7 +467,7 @@ a.kind:hover{text-decoration:none;filter:brightness(.96)}
 </header>
 <main id="main">
   <i id="prog" aria-hidden="true"></i>
-  <div id="view"><div class="load"><svg class="logo" style="width:56px;height:56px" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="11" fill="#006ca3"/><path d="M13 9v22" stroke="#fff" stroke-width="5" stroke-linecap="round"/><path d="M28 9 16.5 20.5 28.5 31" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none"/><circle cx="30" cy="10" r="4" fill="#c07229"/></svg><h2>Chargement du wiki</h2><p id="ldt" style="color:var(--mut);margin:0">Récupération des pages…</p><div class="bar"><i id="ldb"></i></div></div></div>
+  <div id="view"><div class="load"><svg class="logo" style="width:56px;height:56px" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="10" fill="#006ca3"/><rect x="8.5" y="8" width="7" height="24" rx="2" fill="#fff"/><path d="M18.5 19.6 26.2 8.9a2 2 0 0 1 1.6-.9h4.6a1 1 0 0 1 .8 1.6l-8.6 12.1z" fill="#f3a55f"/><path d="m21.2 22.9 4.6-6.4 8 13.9a1 1 0 0 1-.9 1.6h-5a2 2 0 0 1-1.7-1z" fill="#fff"/></svg><h2>Chargement du wiki</h2><p id="ldt" style="color:var(--mut);margin:0">Récupération des pages…</p><div class="bar"><i id="ldb"></i></div></div></div>
 </main>
 </div>
 <div class="ov" id="ov" hidden></div>
