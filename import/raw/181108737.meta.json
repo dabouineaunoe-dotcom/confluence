@@ -1,0 +1,30 @@
+{
+ "id": "181108737",
+ "type": "page",
+ "title": "KCafé n°11 - 20/11/2026",
+ "spaceId": "458757",
+ "created": "2026-11-20T12:50:46.838Z",
+ "updated": "2026-11-20T15:23:28.797Z",
+ "version": 2,
+ "author": "Noé Dabouineau",
+ "authorId": "712020:508b6975-73a5-45d6-9e6b-c4ae7e1a7cf7",
+ "contentState": null,
+ "titleEmoji": null,
+ "ancestors": [
+  {
+   "id": "458918",
+   "type": "page",
+   "title": "Kirving"
+  },
+  {
+   "id": "180912129",
+   "type": "folder",
+   "title": "Évènements"
+  },
+  {
+   "id": "180977665",
+   "type": "folder",
+   "title": "KCafé"
+  }
+ ]
+}

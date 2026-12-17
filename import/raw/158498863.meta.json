@@ -1,0 +1,40 @@
+{
+ "id": "158498863",
+ "type": "page",
+ "title": "2026.10.19 - Point hebdo KAD4ALL",
+ "spaceId": "458757",
+ "created": "2026-10-19T08:21:29.759Z",
+ "updated": "2026-10-22T07:38:30.596Z",
+ "version": 3,
+ "author": "Bastien Lievre",
+ "authorId": "712020:e51fb1ca-01c1-47b2-95ff-bf2444867fa6",
+ "contentState": "Vérifiée",
+ "titleEmoji": null,
+ "ancestors": [
+  {
+   "id": "458918",
+   "type": "page",
+   "title": "Kirving"
+  },
+  {
+   "id": "557219",
+   "type": "folder",
+   "title": "3. Dév. Applications"
+  },
+  {
+   "id": "24674365",
+   "type": "folder",
+   "title": "Projets Apps"
+  },
+  {
+   "id": "11436077",
+   "type": "folder",
+   "title": "KAD4ALL"
+  },
+  {
+   "id": "23429124",
+   "type": "folder",
+   "title": "CRs KAD4ALL"
+  }
+ ]
+}

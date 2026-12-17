@@ -1,0 +1,25 @@
+{
+ "id": "2687002",
+ "type": "page",
+ "title": "Product Lifecycle Management (PLM) & Gestion Electronique des Documents (GED)",
+ "spaceId": "458757",
+ "created": "2026-01-21T06:53:40.817Z",
+ "updated": "2026-02-27T13:33:07.755Z",
+ "version": 4,
+ "author": "Robin Moineau",
+ "authorId": "712020:3566431a-a0ce-4981-9439-6e6f1faa21e1",
+ "contentState": "Prêt à être revu",
+ "titleEmoji": null,
+ "ancestors": [
+  {
+   "id": "458918",
+   "type": "page",
+   "title": "Kirving"
+  },
+  {
+   "id": "655361",
+   "type": "folder",
+   "title": "1. Présentation"
+  }
+ ]
+}

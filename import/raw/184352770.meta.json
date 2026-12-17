@@ -1,0 +1,41 @@
+{
+  "id": "184352770",
+  "type": "live_doc",
+  "title": "Analyse tickets QUAL : plan d'action priorisé (à titre informatif)",
+  "spaceId": "458757",
+  "created": "2026-11-26T10:49:19.411Z",
+  "updated": "2026-12-17T14:20:41.349Z",
+  "version": 1,
+  "author": "Noé Dabouineau",
+  "authorId": "712020:61efd9ca-775a-46a1-9a81-985d1fbccf0a",
+  "contentState": null,
+  "titleEmoji": null,
+  "bodyFormat": "html",
+  "ancestors": [
+    {
+      "id": "458918",
+      "type": "page",
+      "title": "Kirving"
+    },
+    {
+      "id": "458963",
+      "type": "folder",
+      "title": "5. Référentiels client"
+    },
+    {
+      "id": "12058722",
+      "type": "folder",
+      "title": "VCA"
+    },
+    {
+      "id": "174325772",
+      "type": "folder",
+      "title": "Migration V2025"
+    },
+    {
+      "id": "174260238",
+      "type": "page",
+      "title": "Analyse tickets QUAL"
+    }
+  ]
+}

@@ -1,0 +1,4322 @@
+[
+ {
+  "id": "458918",
+  "type": "page",
+  "title": "Kirving",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-03-10T10:28:13.000Z",
+  "excerpt": "Filtrer par étiquette Récemment mis à jour",
+  "url": "/spaces/Kirving/pages/458918"
+ },
+ {
+  "id": "655361",
+  "type": "folder",
+  "title": "1. Présentation",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-02-16T08:33:09.000Z",
+  "excerpt": "",
+  "url": "/spaces/Kirving/folder/655361"
+ },
+ {
+  "id": "622596",
+  "type": "folder",
+  "title": "2. Visiativ PLM",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-03-05T13:29:10.000Z",
+  "excerpt": "",
+  "url": "/spaces/Kirving/folder/622596"
+ },
+ {
+  "id": "557219",
+  "type": "folder",
+  "title": "3. Dév. Applications",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-03-05T13:29:33.000Z",
+  "excerpt": "",
+  "url": "/spaces/Kirving/folder/557219"
+ },
+ {
+  "id": "65704",
+  "type": "folder",
+  "title": "4. IA",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-01-14T10:07:41.000Z",
+  "excerpt": "",
+  "url": "/spaces/Kirving/folder/65704"
+ },
+ {
+  "id": "458963",
+  "type": "folder",
+  "title": "5. Référentiels client",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-03-24T22:22:48.000Z",
+  "excerpt": "",
+  "url": "/spaces/Kirving/folder/458963"
+ },
+ {
+  "id": "164142",
+  "type": "folder",
+  "title": "7. Base de connaissance",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-10-12T07:37:30.000Z",
+  "excerpt": "",
+  "url": "/spaces/Kirving/folder/164142"
+ },
+ {
+  "id": "2654210",
+  "type": "page",
+  "title": "Introduction",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-10-14T08:14:57.000Z",
+  "excerpt": "Bienvenue sur la plateforme de support de la société Kirving",
+  "url": "/spaces/Kirving/pages/2654210"
+ },
+ {
+  "id": "2785281",
+  "type": "page",
+  "title": "Tierce Maintenance Applicative (TMA)",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-02-27T13:32:53.000Z",
+  "excerpt": "La TMA (Tierce Maintenance Applicative) correspond à l’ensemble des services assurés par Kirving",
+  "url": "/spaces/Kirving/pages/2785281"
+ },
+ {
+  "id": "2687002",
+  "type": "page",
+  "title": "Product Lifecycle Management (PLM) & Gestion Electronique des Documents (GED)",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-02-27T13:33:07.000Z",
+  "excerpt": "Le PLM et la GED sont deux piliers essentiels",
+  "url": "/spaces/Kirving/pages/2687002"
+ },
+ {
+  "id": "3964929",
+  "type": "whiteboard",
+  "title": "Roadmap KAD4ALL",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-09-25T06:59:51.000Z",
+  "excerpt": "Responsable / Installer le back (NestJS)",
+  "url": "/spaces/Kirving/whiteboard/3964929"
+ },
+ {
+  "id": "11403291",
+  "type": "page",
+  "title": "Développement d'applications",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-02-27T13:34:21.000Z",
+  "excerpt": "Kirving élargit son offre en créant un pôle de développement web",
+  "url": "/spaces/Kirving/pages/11403291"
+ },
+ {
+  "id": "11501571",
+  "type": "page",
+  "title": "Intégration de solutions d’Intelligence Artificielle",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-05-26T13:33:45.000Z",
+  "excerpt": "Kirving enrichit son offre en proposant l’intégration de solutions d’IA",
+  "url": "/spaces/Kirving/pages/11501571"
+ },
+ {
+  "id": "11534339",
+  "type": "page",
+  "title": "Editions & Versions",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-02-23T14:15:37.000Z",
+  "excerpt": "La suite Visiativ PLM se décline en plusieurs éditions packagées",
+  "url": "/spaces/Kirving/pages/11534339"
+ },
+ {
+  "id": "10682397",
+  "type": "page",
+  "title": "Modules",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-02-20T15:14:00.000Z",
+  "excerpt": "Docstar, SE Manager, Model Shape, docBundle, flowboard, flownet, flowscan",
+  "url": "/spaces/Kirving/pages/10682397"
+ },
+ {
+  "id": "11436043",
+  "type": "page",
+  "title": "Connecteurs & Interopérabilité",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-02-20T15:13:50.000Z",
+  "excerpt": "Outils : ROA, Bibliothèque, office.",
+  "url": "/spaces/Kirving/pages/11436043"
+ },
+ {
+  "id": "11534346",
+  "type": "page",
+  "title": "Architecture",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-03-11T15:27:33.000Z",
+  "excerpt": "La suite Visiativ PLM repose sur une architecture applicative modulable",
+  "url": "/spaces/Kirving/pages/11534346"
+ },
+ {
+  "id": "11567124",
+  "type": "page",
+  "title": "Infrastructure et déploiement",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-02-27T13:35:30.000Z",
+  "excerpt": "Infrastructure et déploiement de la suite Visiativ PLM",
+  "url": "/spaces/Kirving/pages/11567124"
+ },
+ {
+  "id": "10682412",
+  "type": "page",
+  "title": "Hébergement, infrastructure et déploiement",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-03-11T14:43:35.000Z",
+  "excerpt": "=> Rédiger un topo sur Neptune",
+  "url": "/spaces/Kirving/pages/10682412"
+ },
+ {
+  "id": "11501578",
+  "type": "folder",
+  "title": "Agents",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-02-16T08:42:50.000Z",
+  "excerpt": "",
+  "url": "/spaces/Kirving/folder/11501578"
+ },
+ {
+  "id": "10682419",
+  "type": "folder",
+  "title": "Apprentissage",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-02-16T08:43:34.000Z",
+  "excerpt": "",
+  "url": "/spaces/Kirving/folder/10682419"
+ },
+ {
+  "id": "10649616",
+  "type": "folder",
+  "title": "Support à distance",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-02-16T08:50:04.000Z",
+  "excerpt": "",
+  "url": "/spaces/Kirving/folder/10649616"
+ },
+ {
+  "id": "10649617",
+  "type": "folder",
+  "title": "Documentation Apps",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-03-05T13:31:48.000Z",
+  "excerpt": "",
+  "url": "/spaces/Kirving/folder/10649617"
+ },
+ {
+  "id": "11567146",
+  "type": "folder",
+  "title": "Documentation VPLM",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-03-24T21:24:56.000Z",
+  "excerpt": "",
+  "url": "/spaces/Kirving/folder/11567146"
+ },
+ {
+  "id": "11436077",
+  "type": "folder",
+  "title": "KAD4ALL",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-03-27T13:29:28.000Z",
+  "excerpt": "",
+  "url": "/spaces/Kirving/folder/11436077"
+ },
+ {
+  "id": "11534355",
+  "type": "folder",
+  "title": "Documentation IA",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-03-05T13:33:23.000Z",
+  "excerpt": "",
+  "url": "/spaces/Kirving/folder/11534355"
+ },
+ {
+  "id": "11730945",
+  "type": "page",
+  "title": "TeamViewer",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-02-27T13:36:26.000Z",
+  "excerpt": "1. Support immédiat",
+  "url": "/spaces/Kirving/pages/11730945"
+ },
+ {
+  "id": "11698180",
+  "type": "folder",
+  "title": "Node.js",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-02-16T10:10:45.000Z",
+  "excerpt": "",
+  "url": "/spaces/Kirving/folder/11698180"
+ },
+ {
+  "id": "11501588",
+  "type": "folder",
+  "title": "Angular",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-02-16T10:12:20.000Z",
+  "excerpt": "",
+  "url": "/spaces/Kirving/folder/11501588"
+ },
+ {
+  "id": "11763715",
+  "type": "folder",
+  "title": "Nest",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-02-16T10:12:29.000Z",
+  "excerpt": "",
+  "url": "/spaces/Kirving/folder/11763715"
+ },
+ {
+  "id": "11698181",
+  "type": "folder",
+  "title": "React",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-02-16T10:12:43.000Z",
+  "excerpt": "",
+  "url": "/spaces/Kirving/folder/11698181"
+ },
+ {
+  "id": "11501590",
+  "type": "folder",
+  "title": "SQL",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-02-16T10:13:07.000Z",
+  "excerpt": "",
+  "url": "/spaces/Kirving/folder/11501590"
+ },
+ {
+  "id": "11665417",
+  "type": "folder",
+  "title": "AUPL",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-02-16T10:13:13.000Z",
+  "excerpt": "",
+  "url": "/spaces/Kirving/folder/11665417"
+ },
+ {
+  "id": "11698182",
+  "type": "folder",
+  "title": "Modules",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-02-16T10:13:20.000Z",
+  "excerpt": "",
+  "url": "/spaces/Kirving/folder/11698182"
+ },
+ {
+  "id": "11534363",
+  "type": "folder",
+  "title": "Connecteurs & Interopérabilité",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-02-16T10:13:32.000Z",
+  "excerpt": "",
+  "url": "/spaces/Kirving/folder/11534363"
+ },
+ {
+  "id": "11534364",
+  "type": "folder",
+  "title": "Architecture",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-02-16T10:13:41.000Z",
+  "excerpt": "",
+  "url": "/spaces/Kirving/folder/11534364"
+ },
+ {
+  "id": "11796488",
+  "type": "folder",
+  "title": "Infrastructure et déploiement",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-02-16T10:13:52.000Z",
+  "excerpt": "",
+  "url": "/spaces/Kirving/folder/11796488"
+ },
+ {
+  "id": "11665418",
+  "type": "folder",
+  "title": "TESA Technology",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-02-16T10:34:17.000Z",
+  "excerpt": "",
+  "url": "/spaces/Kirving/folder/11665418"
+ },
+ {
+  "id": "11403347",
+  "type": "folder",
+  "title": "EVERAXIS",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-02-16T17:13:12.000Z",
+  "excerpt": "",
+  "url": "/spaces/Kirving/folder/11403347"
+ },
+ {
+  "id": "11698183",
+  "type": "folder",
+  "title": "FIVE SYLEPS",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-02-16T10:34:42.000Z",
+  "excerpt": "",
+  "url": "/spaces/Kirving/folder/11698183"
+ },
+ {
+  "id": "11763716",
+  "type": "folder",
+  "title": "KUKA Systems Aerospace",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-02-16T10:35:07.000Z",
+  "excerpt": "",
+  "url": "/spaces/Kirving/folder/11763716"
+ },
+ {
+  "id": "11501592",
+  "type": "folder",
+  "title": "RAYDIALL",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-02-16T10:35:17.000Z",
+  "excerpt": "",
+  "url": "/spaces/Kirving/folder/11501592"
+ },
+ {
+  "id": "11829257",
+  "type": "folder",
+  "title": "RAYMOND WEIL",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-02-16T10:35:39.000Z",
+  "excerpt": "",
+  "url": "/spaces/Kirving/folder/11829257"
+ },
+ {
+  "id": "11436085",
+  "type": "folder",
+  "title": "TensorFlow",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-02-16T10:14:50.000Z",
+  "excerpt": "",
+  "url": "/spaces/Kirving/folder/11436085"
+ },
+ {
+  "id": "10649618",
+  "type": "folder",
+  "title": "n8n",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-02-16T10:15:00.000Z",
+  "excerpt": "",
+  "url": "/spaces/Kirving/folder/10649618"
+ },
+ {
+  "id": "11436086",
+  "type": "folder",
+  "title": "Formation 2026",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-02-16T10:15:21.000Z",
+  "excerpt": "",
+  "url": "/spaces/Kirving/folder/11436086"
+ },
+ {
+  "id": "10682445",
+  "type": "folder",
+  "title": "Datasets",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-02-16T10:16:16.000Z",
+  "excerpt": "",
+  "url": "/spaces/Kirving/folder/10682445"
+ },
+ {
+  "id": "11534365",
+  "type": "folder",
+  "title": "8. Formations",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-10-12T07:37:24.000Z",
+  "excerpt": "",
+  "url": "/spaces/Kirving/folder/11534365"
+ },
+ {
+  "id": "11730955",
+  "type": "folder",
+  "title": "RADIALL",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-02-16T10:35:50.000Z",
+  "excerpt": "",
+  "url": "/spaces/Kirving/folder/11730955"
+ },
+ {
+  "id": "11730956",
+  "type": "folder",
+  "title": "ROLLIX-DEFONTAINE",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-02-16T10:36:05.000Z",
+  "excerpt": "",
+  "url": "/spaces/Kirving/folder/11730956"
+ },
+ {
+  "id": "11534366",
+  "type": "folder",
+  "title": "LA PIERRETTE",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-02-16T10:36:43.000Z",
+  "excerpt": "",
+  "url": "/spaces/Kirving/folder/11534366"
+ },
+ {
+  "id": "11534367",
+  "type": "folder",
+  "title": "CROUZET",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-02-16T10:36:56.000Z",
+  "excerpt": "",
+  "url": "/spaces/Kirving/folder/11534367"
+ },
+ {
+  "id": "11763718",
+  "type": "page",
+  "title": "La page d'accueil Audros ne s'affiche pas",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-02-16T11:49:09.000Z",
+  "excerpt": "Audros - URL de la Page de connexion",
+  "url": "/spaces/Kirving/pages/11763718"
+ },
+ {
+  "id": "11796492",
+  "type": "folder",
+  "title": "Dms",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-02-16T11:47:59.000Z",
+  "excerpt": "",
+  "url": "/spaces/Kirving/folder/11796492"
+ },
+ {
+  "id": "11730967",
+  "type": "folder",
+  "title": "Oracle",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-02-16T11:48:11.000Z",
+  "excerpt": "",
+  "url": "/spaces/Kirving/folder/11730967"
+ },
+ {
+  "id": "10682448",
+  "type": "page",
+  "title": "Changement des ports du module XDB",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-02-16T11:49:42.000Z",
+  "excerpt": "Le module XDB de Oracle est parfois installé de façon automatique",
+  "url": "/spaces/Kirving/pages/10682448"
+ },
+ {
+  "id": "10682455",
+  "type": "page",
+  "title": "Modifier l'encodage (charset) d'une base Oracle",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-02-16T11:50:49.000Z",
+  "excerpt": "La modification de l'encodage d'une base Oracle",
+  "url": "/spaces/Kirving/pages/10682455"
+ },
+ {
+  "id": "11567162",
+  "type": "page",
+  "title": "Chargement d'une base Audros sur Oracle XE (10 ou 11)",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-02-16T11:52:01.000Z",
+  "excerpt": "Suivre les instructions ci-dessous.",
+  "url": "/spaces/Kirving/pages/11567162"
+ },
+ {
+  "id": "11730977",
+  "type": "page",
+  "title": "Connexion avec driver JDBC - mot de passe incorrect !",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-02-16T11:53:08.000Z",
+  "excerpt": "ORA-01017",
+  "url": "/spaces/Kirving/pages/11730977"
+ },
+ {
+  "id": "11698191",
+  "type": "page",
+  "title": "Particularités avec Oracle 18",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-02-16T11:54:14.000Z",
+  "excerpt": "Infos à savoir",
+  "url": "/spaces/Kirving/pages/11698191"
+ },
+ {
+  "id": "10649630",
+  "type": "page",
+  "title": "Oracle 9i, 10g, 11g - RMAN, stratégies d'utilisation",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-02-16T11:55:15.000Z",
+  "excerpt": "",
+  "url": "/spaces/Kirving/pages/10649630"
+ },
+ {
+  "id": "11436107",
+  "type": "page",
+  "title": "Connexion à une BDD sous Oracle avec SQL*Plus",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-02-16T11:58:03.000Z",
+  "excerpt": "Première connexion avec SQL*Plus",
+  "url": "/spaces/Kirving/pages/11436107"
+ },
+ {
+  "id": "11534390",
+  "type": "page",
+  "title": "Oracle et fichier host",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-02-16T11:58:43.000Z",
+  "excerpt": "Il faut veiller à ne pas associer le nom de la machine avec son adresse IP",
+  "url": "/spaces/Kirving/pages/11534390"
+ },
+ {
+  "id": "11730998",
+  "type": "page",
+  "title": "Dézipper un fichier JAR",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-02-16T11:59:57.000Z",
+  "excerpt": "jar xf",
+  "url": "/spaces/Kirving/pages/11730998"
+ },
+ {
+  "id": "10682470",
+  "type": "folder",
+  "title": "Java",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-02-16T11:59:18.000Z",
+  "excerpt": "",
+  "url": "/spaces/Kirving/folder/10682470"
+ },
+ {
+  "id": "12025857",
+  "type": "folder",
+  "title": "CADI",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-02-16T15:19:58.000Z",
+  "excerpt": "",
+  "url": "/spaces/Kirving/folder/12025857"
+ },
+ {
+  "id": "12058625",
+  "type": "page",
+  "title": "Activation des traces de débug du connecteur CADI",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-02-16T15:20:19.000Z",
+  "excerpt": "Actions à réaliser sur chaque PC concerné.",
+  "url": "/spaces/Kirving/pages/12058625"
+ },
+ {
+  "id": "12189697",
+  "type": "page",
+  "title": "CADI process error - Rangement de fichier STEP à partir de SolidWorks",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-02-16T15:21:59.000Z",
+  "excerpt": "Problème d'option sur SolidWorks",
+  "url": "/spaces/Kirving/pages/12189697"
+ },
+ {
+  "id": "12091409",
+  "type": "folder",
+  "title": "Chiffrement",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-02-16T15:23:11.000Z",
+  "excerpt": "",
+  "url": "/spaces/Kirving/folder/12091409"
+ },
+ {
+  "id": "12058644",
+  "type": "page",
+  "title": "Déchiffrement mdp audros",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-02-16T15:24:11.000Z",
+  "excerpt": "Le script aupl joint permet de récupérer les mots de passe",
+  "url": "/spaces/Kirving/pages/12058644"
+ },
+ {
+  "id": "11960323",
+  "type": "folder",
+  "title": "Windows Server 2008-201X",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-02-16T15:25:17.000Z",
+  "excerpt": "",
+  "url": "/spaces/Kirving/folder/11960323"
+ },
+ {
+  "id": "12091422",
+  "type": "folder",
+  "title": "Abeille Forms Designer",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-02-16T15:27:28.000Z",
+  "excerpt": "",
+  "url": "/spaces/Kirving/folder/12091422"
+ },
+ {
+  "id": "12058658",
+  "type": "page",
+  "title": ".NET Framework 3.5, ajout fonctionnalités sur serveur Windows 2012",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-02-16T15:26:49.000Z",
+  "excerpt": "Gestionnaire de serveur",
+  "url": "/spaces/Kirving/pages/12058658"
+ },
+ {
+  "id": "12058665",
+  "type": "page",
+  "title": "Ouvrir une vue graphique directement à partir de ModelShape",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-02-16T15:28:20.000Z",
+  "excerpt": "audros.viewdesigner.driveMode",
+  "url": "/spaces/Kirving/pages/12058665"
+ },
+ {
+  "id": "12222469",
+  "type": "folder",
+  "title": "Poste Client Audros",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-02-16T15:31:37.000Z",
+  "excerpt": "",
+  "url": "/spaces/Kirving/folder/12222469"
+ },
+ {
+  "id": "12222470",
+  "type": "page",
+  "title": "Paramétrage Firewall poste client Audros",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-02-16T15:33:32.000Z",
+  "excerpt": "Audros Callback (ports 2001 à 2050)",
+  "url": "/spaces/Kirving/pages/12222470"
+ },
+ {
+  "id": "11993104",
+  "type": "folder",
+  "title": "DocStar",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-02-16T15:34:18.000Z",
+  "excerpt": "",
+  "url": "/spaces/Kirving/folder/11993104"
+ },
+ {
+  "id": "12222477",
+  "type": "folder",
+  "title": "Audros - PLM",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-02-16T15:37:09.000Z",
+  "excerpt": "",
+  "url": "/spaces/Kirving/folder/12222477"
+ },
+ {
+  "id": "12124183",
+  "type": "page",
+  "title": "Règles d'indiçage / copie - Pack PLM Audros",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-02-16T15:40:06.000Z",
+  "excerpt": "Pack PLM guide utilisateur",
+  "url": "/spaces/Kirving/pages/12124183"
+ },
+ {
+  "id": "12255239",
+  "type": "page",
+  "title": "Vue nomenclature (vue métier)",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-02-16T15:40:48.000Z",
+  "excerpt": "JEditorPane AW_structure.jsp",
+  "url": "/spaces/Kirving/pages/12255239"
+ },
+ {
+  "id": "12025888",
+  "type": "folder",
+  "title": "Connecteur SAGE X3",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-02-16T15:41:36.000Z",
+  "excerpt": "",
+  "url": "/spaces/Kirving/folder/12025888"
+ },
+ {
+  "id": "12091432",
+  "type": "page",
+  "title": "Foxit - Logiciel de visualisation, création, modification de PDF",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-02-16T15:42:40.000Z",
+  "excerpt": "Foxit, connecteur SAGE X3",
+  "url": "/spaces/Kirving/pages/12091432"
+ },
+ {
+  "id": "12058674",
+  "type": "page",
+  "title": "Pb d'Impression des ordres de fabrication (OF) à partir de SAGE X3",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-02-16T15:43:34.000Z",
+  "excerpt": "Les OF ne s'impriment plus",
+  "url": "/spaces/Kirving/pages/12058674"
+ },
+ {
+  "id": "12058681",
+  "type": "folder",
+  "title": "Audros - GED",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-02-16T15:44:22.000Z",
+  "excerpt": "",
+  "url": "/spaces/Kirving/folder/12058681"
+ },
+ {
+  "id": "12353548",
+  "type": "page",
+  "title": "Aperçu des vignettes (méthodes d'accès)",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-02-16T15:46:48.000Z",
+  "excerpt": "Aperçu des fichiers",
+  "url": "/spaces/Kirving/pages/12353548"
+ },
+ {
+  "id": "12124211",
+  "type": "page",
+  "title": "Ajout sous-menu contextuel \"Régénérer les vignettes\"",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-02-16T15:48:11.000Z",
+  "excerpt": "SE Manager",
+  "url": "/spaces/Kirving/pages/12124211"
+ },
+ {
+  "id": "11993122",
+  "type": "page",
+  "title": "Pas d'accès au statut 'Obsolete' avec rôle 'Contributeur'",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-02-16T15:48:40.000Z",
+  "excerpt": "Pack GED (Docstar)",
+  "url": "/spaces/Kirving/pages/11993122"
+ },
+ {
+  "id": "12025905",
+  "type": "page",
+  "title": "Erreur en création d'un projet comportant des documents DocStar",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-02-16T15:49:59.000Z",
+  "excerpt": "Message d'erreur TCL",
+  "url": "/spaces/Kirving/pages/12025905"
+ },
+ {
+  "id": "12353570",
+  "type": "page",
+  "title": "Différences entre \"Modules\", \"Licences\", \"Packages\".",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-02-16T15:50:38.000Z",
+  "excerpt": "Installation Demo d'Audros",
+  "url": "/spaces/Kirving/pages/12353570"
+ },
+ {
+  "id": "12091453",
+  "type": "page",
+  "title": "Pb d'ouverture de fichier attaché de type PDF (double clic)",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-02-16T15:51:44.000Z",
+  "excerpt": "Acrobat Reader erreur",
+  "url": "/spaces/Kirving/pages/12091453"
+ },
+ {
+  "id": "12189739",
+  "type": "page",
+  "title": "Désactivation de la vérification des abonnements (gestion de projet)",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-02-16T15:53:02.000Z",
+  "excerpt": "audros.se.project.subscriptionManagement",
+  "url": "/spaces/Kirving/pages/12189739"
+ },
+ {
+  "id": "12058706",
+  "type": "folder",
+  "title": "WMware",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-02-16T15:53:42.000Z",
+  "excerpt": "",
+  "url": "/spaces/Kirving/folder/12058706"
+ },
+ {
+  "id": "12124234",
+  "type": "page",
+  "title": "Error while powering on: unable to open kernel device '\\\\.\\VMCIDev\\VMX' ...",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-02-16T15:55:01.000Z",
+  "excerpt": "VMware Workstation player 15 ou 16",
+  "url": "/spaces/Kirving/pages/12124234"
+ },
+ {
+  "id": "11993136",
+  "type": "folder",
+  "title": "AWS",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-02-16T15:59:08.000Z",
+  "excerpt": "",
+  "url": "/spaces/Kirving/folder/11993136"
+ },
+ {
+  "id": "11960394",
+  "type": "page",
+  "title": "Accès à SE Manager à partir d'AWS (navigateur internet)",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-02-16T15:57:00.000Z",
+  "excerpt": "?prop=ADMIN",
+  "url": "/spaces/Kirving/pages/11960394"
+ },
+ {
+  "id": "12091462",
+  "type": "folder",
+  "title": "Clonage",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-02-16T15:59:26.000Z",
+  "excerpt": "",
+  "url": "/spaces/Kirving/folder/12091462"
+ },
+ {
+  "id": "12058714",
+  "type": "page",
+  "title": "Clonage d'un serveur WS2012R2 avec Oracle 18 C Express",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-02-16T16:01:03.000Z",
+  "excerpt": "Préambule : arrêter les services",
+  "url": "/spaces/Kirving/pages/12058714"
+ },
+ {
+  "id": "12189747",
+  "type": "folder",
+  "title": "Robocopy - Mise en oeuvre, options et exemples",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-02-16T16:01:59.000Z",
+  "excerpt": "",
+  "url": "/spaces/Kirving/folder/12189747"
+ },
+ {
+  "id": "12189748",
+  "type": "page",
+  "title": "Robocopy - Mise en oeuvre, options et exemples",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-02-16T16:03:42.000Z",
+  "excerpt": "Présentation de la commande Robocopy",
+  "url": "/spaces/Kirving/pages/12189748"
+ },
+ {
+  "id": "12058722",
+  "type": "folder",
+  "title": "VCA",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-02-16T17:13:21.000Z",
+  "excerpt": "",
+  "url": "/spaces/Kirving/folder/12058722"
+ },
+ {
+  "id": "12091478",
+  "type": "folder",
+  "title": "PETZL",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-02-16T17:13:35.000Z",
+  "excerpt": "",
+  "url": "/spaces/Kirving/folder/12091478"
+ },
+ {
+  "id": "12615681",
+  "type": "folder",
+  "title": "99. Archive",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-10-12T07:37:13.000Z",
+  "excerpt": "",
+  "url": "/spaces/Kirving/folder/12615681"
+ },
+ {
+  "id": "12582914",
+  "type": "page",
+  "title": "Un certificat x509 - A quoi ça sert et quel est son rôle",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-02-17T07:54:00.000Z",
+  "excerpt": "Qu’est-ce qu’un certificat x509, son rôle dans le cadre du protocole SSL",
+  "url": "/spaces/Kirving/pages/12582914"
+ },
+ {
+  "id": "12582934",
+  "type": "page",
+  "title": "Migration menus contextuels (fichier object_menu.xml)",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-02-17T07:54:42.000Z",
+  "excerpt": "exemple qui exécute le script getObjectID.au",
+  "url": "/spaces/Kirving/pages/12582934"
+ },
+ {
+  "id": "12681229",
+  "type": "page",
+  "title": "Mise en œuvre du mode SSO via un annuaire LDAP",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-02-17T07:55:50.000Z",
+  "excerpt": "Mode SSO via un annuaire LDAP",
+  "url": "/spaces/Kirving/pages/12681229"
+ },
+ {
+  "id": "12648480",
+  "type": "page",
+  "title": "Liste des index fractionnés - SQL Server",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-02-17T07:58:03.000Z",
+  "excerpt": "Versions concernées : SQL Server 2005 à 2016",
+  "url": "/spaces/Kirving/pages/12648480"
+ },
+ {
+  "id": "12582948",
+  "type": "folder",
+  "title": "Sécurité et RGPD",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-02-17T07:56:20.000Z",
+  "excerpt": "",
+  "url": "/spaces/Kirving/folder/12582948"
+ },
+ {
+  "id": "12582949",
+  "type": "folder",
+  "title": "Requêtes MS-SQL Server",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-02-17T07:57:01.000Z",
+  "excerpt": "",
+  "url": "/spaces/Kirving/folder/12582949"
+ },
+ {
+  "id": "12648493",
+  "type": "page",
+  "title": "Total des enregistrements présents dans toutes les tables Audros",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-02-17T07:58:30.000Z",
+  "excerpt": "Volumétrie de l'ensemble des tables Audros",
+  "url": "/spaces/Kirving/pages/12648493"
+ },
+ {
+  "id": "12648509",
+  "type": "page",
+  "title": "La solution AUDROS en 3 principes",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-02-17T07:59:32.000Z",
+  "excerpt": "Structurer, Sécuriser, Partager",
+  "url": "/spaces/Kirving/pages/12648509"
+ },
+ {
+  "id": "12582960",
+  "type": "page",
+  "title": "\"Arrêt Adobe Flash Player\" (patch et procédure)",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-02-17T08:01:12.000Z",
+  "excerpt": "Composant Flash non supporté après le 31 décembre 2020",
+  "url": "/spaces/Kirving/pages/12582960"
+ },
+ {
+  "id": "12681263",
+  "type": "page",
+  "title": "SLA (Service Level Agreements)",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-02-17T08:02:07.000Z",
+  "excerpt": "Contrat entre une entreprise et son client",
+  "url": "/spaces/Kirving/pages/12681263"
+ },
+ {
+  "id": "12648530",
+  "type": "page",
+  "title": "Guide utilisateur (ug) V 7.0 (doc pdf V 2.1)",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-02-17T08:03:08.000Z",
+  "excerpt": "Fonctionnalités de l'applet Audros. Source : VISIATIV.",
+  "url": "/spaces/Kirving/pages/12648530"
+ },
+ {
+  "id": "12583017",
+  "type": "page",
+  "title": "Guide utilisateur (ug) V 9 (doc pdf V 9.3.3)",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-02-17T08:03:47.000Z",
+  "excerpt": "Fonctionnalités de l'applet Audros. Source : VISIATIV.",
+  "url": "/spaces/Kirving/pages/12583017"
+ },
+ {
+  "id": "12681270",
+  "type": "folder",
+  "title": "Applet Audros",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-02-17T08:04:05.000Z",
+  "excerpt": "",
+  "url": "/spaces/Kirving/folder/12681270"
+ },
+ {
+  "id": "12615758",
+  "type": "folder",
+  "title": "Doc générale",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-02-17T08:05:01.000Z",
+  "excerpt": "",
+  "url": "/spaces/Kirving/folder/12615758"
+ },
+ {
+  "id": "12615759",
+  "type": "page",
+  "title": "Guide de l'administrateur (ag) - doc. pdf V 1.9",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-02-17T08:05:34.000Z",
+  "excerpt": "Administration de la solution Audros. Source : VISIATIV.",
+  "url": "/spaces/Kirving/pages/12615759"
+ },
+ {
+  "id": "12583024",
+  "type": "page",
+  "title": "Guide de l'administrateur (ag) - Doc. pdf V2.1",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-02-17T08:06:05.000Z",
+  "excerpt": "Administration de la solution Audros. Source : VISIATIV.",
+  "url": "/spaces/Kirving/pages/12583024"
+ },
+ {
+  "id": "12615777",
+  "type": "page",
+  "title": "Guide de l'administrateur (ag) - doc. pdf V 3.0",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-02-17T08:06:35.000Z",
+  "excerpt": "Administration de la solution Audros. Source : VISIATIV.",
+  "url": "/spaces/Kirving/pages/12615777"
+ },
+ {
+  "id": "12583031",
+  "type": "folder",
+  "title": "Prérequis",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-02-17T08:07:03.000Z",
+  "excerpt": "",
+  "url": "/spaces/Kirving/folder/12583031"
+ },
+ {
+  "id": "12648625",
+  "type": "page",
+  "title": "Matrice de compatibilité V 8.6 (màj 04/03/2018)",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-02-17T08:07:43.000Z",
+  "excerpt": "Configurations requises pour Audros",
+  "url": "/spaces/Kirving/pages/12648625"
+ },
+ {
+  "id": "12648644",
+  "type": "page",
+  "title": "Pré-requis techniques (v8.7.2 et v9.7.0, maj du 05/01/2020)",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-02-17T08:12:19.000Z",
+  "excerpt": "Audros s'appuie sur une architecture 5-tiers.",
+  "url": "/spaces/Kirving/pages/12648644"
+ },
+ {
+  "id": "12648651",
+  "type": "folder",
+  "title": "DINST",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-02-17T08:12:10.000Z",
+  "excerpt": "",
+  "url": "/spaces/Kirving/folder/12648651"
+ },
+ {
+  "id": "12615793",
+  "type": "page",
+  "title": "Installation serveur Audros",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-02-17T08:13:14.000Z",
+  "excerpt": "Prérequis et procédure d'installation des modules serveur",
+  "url": "/spaces/Kirving/pages/12615793"
+ },
+ {
+  "id": "12845064",
+  "type": "page",
+  "title": "Installation client Audros",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-02-17T08:13:57.000Z",
+  "excerpt": "Prérequis et procédure d'installation d'un client Audros",
+  "url": "/spaces/Kirving/pages/12845064"
+ },
+ {
+  "id": "14188564",
+  "type": "folder",
+  "title": "Développements VPLM",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-03-05T13:31:06.000Z",
+  "excerpt": "",
+  "url": "/spaces/Kirving/folder/14188564"
+ },
+ {
+  "id": "14286860",
+  "type": "page",
+  "title": "Module de signature PDF",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-03-05T13:31:19.000Z",
+  "excerpt": "",
+  "url": "/spaces/Kirving/pages/14286860"
+ },
+ {
+  "id": "15204362",
+  "type": "page",
+  "title": "VPLM 2024",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-02-23T13:39:50.000Z",
+  "excerpt": "Français Anglais",
+  "url": "/spaces/Kirving/pages/15204362"
+ },
+ {
+  "id": "15138830",
+  "type": "page",
+  "title": "VPLM 2025",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-02-23T13:37:07.000Z",
+  "excerpt": "Français Anglais plm",
+  "url": "/spaces/Kirving/pages/15138830"
+ },
+ {
+  "id": "19791889",
+  "type": "folder",
+  "title": "HEXAGON",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-03-04T09:13:13.000Z",
+  "excerpt": "",
+  "url": "/spaces/Kirving/folder/19791889"
+ },
+ {
+  "id": "20709378",
+  "type": "page",
+  "title": "Erreur Java durant l'exécution : No characters converted : [...]",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-03-05T13:41:28.000Z",
+  "excerpt": "Forcer l'encodage UTF-8 des fichiers",
+  "url": "/spaces/Kirving/pages/20709378"
+ },
+ {
+  "id": "21626884",
+  "type": "page",
+  "title": "2026-02 - IA Python",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-03-16T13:26:48.000Z",
+  "excerpt": "Créer des modèles IA avec Python - ML & Deep Learning",
+  "url": "/spaces/Kirving/pages/21626884"
+ },
+ {
+  "id": "21921794",
+  "type": "page",
+  "title": "2026-01 - Gestion de projet agile",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-03-16T13:35:23.000Z",
+  "excerpt": "Sensibilisation à la gestion de projets / Agilité",
+  "url": "/spaces/Kirving/pages/21921794"
+ },
+ {
+  "id": "21889044",
+  "type": "folder",
+  "title": "KBs VPLM",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-03-24T21:24:44.000Z",
+  "excerpt": "",
+  "url": "/spaces/Kirving/folder/21889044"
+ },
+ {
+  "id": "23101441",
+  "type": "page",
+  "title": "Guide de la génération augmentée par récupération (RAG)",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-03-09T15:00:21.000Z",
+  "excerpt": "",
+  "url": "/spaces/Kirving/pages/23101441"
+ },
+ {
+  "id": "23330817",
+  "type": "page",
+  "title": "2026.03.09 - Point hebdo KAD4ALL",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-03-27T13:30:20.000Z",
+  "excerpt": "Date 09/03/2026 10h00 - 11h00",
+  "url": "/spaces/Kirving/pages/23330817"
+ },
+ {
+  "id": "23429124",
+  "type": "folder",
+  "title": "CRs KAD4ALL",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-03-27T13:29:35.000Z",
+  "excerpt": "",
+  "url": "/spaces/Kirving/folder/23429124"
+ },
+ {
+  "id": "23855118",
+  "type": "page",
+  "title": "Pitch KAD4ALL",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-10-28T13:45:25.000Z",
+  "excerpt": "Gestionnaire de fichier CAO (plan/assemblage/piece)",
+  "url": "/spaces/Kirving/pages/23855118"
+ },
+ {
+  "id": "24182785",
+  "type": "page",
+  "title": "2026.02.10 - Workshop KAD4ALL",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-03-27T13:30:25.000Z",
+  "excerpt": "Changement de stack : React pour le front, Next JS pour le back",
+  "url": "/spaces/Kirving/pages/24182785"
+ },
+ {
+  "id": "24772610",
+  "type": "folder",
+  "title": "Apps",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-03-11T08:05:38.000Z",
+  "excerpt": "",
+  "url": "/spaces/Kirving/folder/24772610"
+ },
+ {
+  "id": "24772611",
+  "type": "page",
+  "title": "2025.02 - Apps Visiativ",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-03-11T08:06:21.000Z",
+  "excerpt": "",
+  "url": "/spaces/Kirving/pages/24772611"
+ },
+ {
+  "id": "24772633",
+  "type": "page",
+  "title": "Prise en main - Fondamentaux",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-03-11T08:10:47.000Z",
+  "excerpt": "pdf compressé limite 100MB",
+  "url": "/spaces/Kirving/pages/24772633"
+ },
+ {
+  "id": "24870913",
+  "type": "page",
+  "title": "Administration - Connecteur CAO",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-03-11T08:09:36.000Z",
+  "excerpt": "",
+  "url": "/spaces/Kirving/pages/24870913"
+ },
+ {
+  "id": "24674365",
+  "type": "folder",
+  "title": "Projets Apps",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-03-11T14:42:25.000Z",
+  "excerpt": "",
+  "url": "/spaces/Kirving/folder/24674365"
+ },
+ {
+  "id": "24772668",
+  "type": "folder",
+  "title": "OGP",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-03-11T14:42:14.000Z",
+  "excerpt": "",
+  "url": "/spaces/Kirving/folder/24772668"
+ },
+ {
+  "id": "26836995",
+  "type": "page",
+  "title": "Désactivation des problèmes relatifs à : Security attack :: session is reused from another machine",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-09-03T15:22:51.000Z",
+  "excerpt": "Fiche incident VPLM - AWS / Applet 9.7",
+  "url": "/spaces/Kirving/pages/26836995"
+ },
+ {
+  "id": "26673205",
+  "type": "page",
+  "title": "Lancement AWS via LDAP : écran de connexion vide",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-03-24T10:46:34.000Z",
+  "excerpt": "Fiche incident VPLM - AWS 9.7 / 9.8",
+  "url": "/spaces/Kirving/pages/26673205"
+ },
+ {
+  "id": "26771505",
+  "type": "page",
+  "title": "Affichage des attributs quand on fait bouton droit / Attachements",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-03-24T10:46:54.000Z",
+  "excerpt": "Fiche incident VPLM - Desktop 9.7",
+  "url": "/spaces/Kirving/pages/26771505"
+ },
+ {
+  "id": "26640448",
+  "type": "page",
+  "title": "Problème au chargement d'un élément (de Audros vers la CAO) : message \"Impossible de lire le fichier audros.out\"",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-03-24T10:47:19.000Z",
+  "excerpt": "Fiche incident VPLM - Connecteur CAO",
+  "url": "/spaces/Kirving/pages/26640448"
+ },
+ {
+  "id": "26705962",
+  "type": "page",
+  "title": "Problème au chargement d'un élément (de Audros vers la CAO) : message \"Impossible de lire le fichier audros.pro\"",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-03-24T10:47:36.000Z",
+  "excerpt": "Fiche incident VPLM - Connecteur CAO",
+  "url": "/spaces/Kirving/pages/26705962"
+ },
+ {
+  "id": "26968070",
+  "type": "page",
+  "title": "Le menu \"Charger en dernière version\" ne s'affiche pas",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-03-24T10:47:51.000Z",
+  "excerpt": "Fiche incident VPLM - Connecteur CAO 9.8",
+  "url": "/spaces/Kirving/pages/26968070"
+ },
+ {
+  "id": "27000848",
+  "type": "page",
+  "title": "La vignette semble se générer correctement mais elle n'est pas visible dans Audros",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-03-24T13:54:58.000Z",
+  "excerpt": "Fiche incident VPLM - Génération des vignettes",
+  "url": "/spaces/Kirving/pages/27000848"
+ },
+ {
+  "id": "26804249",
+  "type": "page",
+  "title": "ModelShape : changement de statut impossible",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-03-24T13:55:30.000Z",
+  "excerpt": "Fiche incident VPLM - ModelShape 9.5",
+  "url": "/spaces/Kirving/pages/26804249"
+ },
+ {
+  "id": "27033618",
+  "type": "page",
+  "title": "Le menu Audros a disparu dans Word",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-03-24T13:56:09.000Z",
+  "excerpt": "Fiche incident VPLM - Connecteur Word",
+  "url": "/spaces/Kirving/pages/27033618"
+ },
+ {
+  "id": "27000869",
+  "type": "page",
+  "title": "Impossible d'exécuter un script aupl : No right to execute \"sql\" function",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-03-24T13:56:37.000Z",
+  "excerpt": "Fiche incident VPLM - Aupl v10",
+  "url": "/spaces/Kirving/pages/27000869"
+ },
+ {
+  "id": "27131913",
+  "type": "page",
+  "title": "En version 10, le séparateur sur le paramétrage des projet est passé de \";\" à \",\"",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-03-24T13:56:59.000Z",
+  "excerpt": "Fiche incident VPLM - SE Manager v10",
+  "url": "/spaces/Kirving/pages/27131913"
+ },
+ {
+  "id": "26968104",
+  "type": "page",
+  "title": "Dans le cycle de vie, il y a une erreur de code sur le traitement des intervenants de type Role.",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-03-16T09:58:17.000Z",
+  "excerpt": "Fiche incident VPLM - Cycle de vie",
+  "url": "/spaces/Kirving/pages/26968104"
+ },
+ {
+  "id": "26771574",
+  "type": "page",
+  "title": "Classement thesaurus ne fonctionne pas",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-03-16T10:01:15.000Z",
+  "excerpt": "Fiche incident VPLM - ModelShape v10",
+  "url": "/spaces/Kirving/pages/26771574"
+ },
+ {
+  "id": "27197470",
+  "type": "page",
+  "title": "Problème de connexion à une base SQLServer hors Audros",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-03-24T10:43:12.000Z",
+  "excerpt": "Fiche incident VPLM - Connecteur SQL Server",
+  "url": "/spaces/Kirving/pages/27197470"
+ },
+ {
+  "id": "27230211",
+  "type": "page",
+  "title": "Perte de la mise en forme de l'affichage au lancement",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-03-16T10:14:26.000Z",
+  "excerpt": "Fiche incident VPLM - SE Manager v10",
+  "url": "/spaces/Kirving/pages/27230211"
+ },
+ {
+  "id": "27131927",
+  "type": "page",
+  "title": "La modification de menu contextuel SE Manager ne fonctionne pas",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-10-05T15:42:30.000Z",
+  "excerpt": "Fiche incident VPLM - SE Manager",
+  "url": "/spaces/Kirving/pages/27131927"
+ },
+ {
+  "id": "26705981",
+  "type": "page",
+  "title": "Problème de génération des vignettes : thumbnailExtractor ne fonctionne pas",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-03-24T13:45:16.000Z",
+  "excerpt": "Fiche incident VPLM - Desktop, AWS, Thumbnail",
+  "url": "/spaces/Kirving/pages/26705981"
+ },
+ {
+  "id": "27066408",
+  "type": "page",
+  "title": "Problème lors de la génération de vignettes",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-03-16T13:39:16.000Z",
+  "excerpt": "Fiche incident VPLM v10",
+  "url": "/spaces/Kirving/pages/27066408"
+ },
+ {
+  "id": "26640490",
+  "type": "page",
+  "title": "Vignettes créées mais non visibles",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-03-16T13:36:15.000Z",
+  "excerpt": "Fiche incident VPLM - Desktop & AWS V2024",
+  "url": "/spaces/Kirving/pages/26640490"
+ },
+ {
+  "id": "26673314",
+  "type": "page",
+  "title": "Génération de PDF via CADI sans couches",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-03-16T10:40:41.000Z",
+  "excerpt": "Fiche incident VPLM - CADI V2024",
+  "url": "/spaces/Kirving/pages/26673314"
+ },
+ {
+  "id": "26411142",
+  "type": "page",
+  "title": "Le complément Audros ne reste pas sélectionné sous SolidWorks",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-03-24T13:46:43.000Z",
+  "excerpt": "Fiche incident VPLM - Connecteur CAO SolidWorks",
+  "url": "/spaces/Kirving/pages/26411142"
+ },
+ {
+  "id": "26804271",
+  "type": "page",
+  "title": "AU_searchtabfield ne fonctionne pas dans VPLM Desktop",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-03-24T13:48:00.000Z",
+  "excerpt": "Fiche incident VPLM - Desktop, Aupl v11",
+  "url": "/spaces/Kirving/pages/26804271"
+ },
+ {
+  "id": "26968123",
+  "type": "page",
+  "title": "Filtrer la ou les CAOs utilisée(s) par le client",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-03-24T13:49:03.000Z",
+  "excerpt": "Fiche incident VPLM - Connecteur CAO",
+  "url": "/spaces/Kirving/pages/26968123"
+ },
+ {
+  "id": "26771611",
+  "type": "page",
+  "title": "Impossible d'attacher un fichier sur une classe qui est en vue tabulaire et non métier",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-03-24T13:50:03.000Z",
+  "excerpt": "Fiche incident VPLM - Desktop V2024.1",
+  "url": "/spaces/Kirving/pages/26771611"
+ },
+ {
+  "id": "26968130",
+  "type": "page",
+  "title": "Pour un abonnement avec plusieurs modificateurs, l'email n'est pas envoyé",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-03-24T13:51:55.000Z",
+  "excerpt": "Fiche incident VPLM v11",
+  "url": "/spaces/Kirving/pages/26968130"
+ },
+ {
+  "id": "27099185",
+  "type": "page",
+  "title": "La fonction AU_searchtabfield ne fonctionne pas correctement avec le separateur \"",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "\"",
+  "excerpt": "2026-03-16T11:11:03.000Z|Fiche incident VPLM V2025",
+  "url": "/spaces/Kirving/pages/27099185"
+ },
+ {
+  "id": "26837087",
+  "type": "page",
+  "title": "Le caractère \"&\" pose problème dans un JSON (hors URL)",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-03-16T12:31:30.000Z",
+  "excerpt": "Fiche incident VPLM - Aupl, Json",
+  "url": "/spaces/Kirving/pages/26837087"
+ },
+ {
+  "id": "26837102",
+  "type": "page",
+  "title": "Dans les Apps, l'affichage de la structure ne fonctionne pas",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-03-24T13:24:43.000Z",
+  "excerpt": "Fiche incident VPLM - Apps V2024",
+  "url": "/spaces/Kirving/pages/26837102"
+ },
+ {
+  "id": "26673355",
+  "type": "page",
+  "title": "Compte verrouillé suite à plusieurs mots de passe erronés",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-03-16T12:30:24.000Z",
+  "excerpt": "Fiche incident VPLM v11",
+  "url": "/spaces/Kirving/pages/26673355"
+ },
+ {
+  "id": "26837116",
+  "type": "page",
+  "title": "App Configuration : la liste des classes est vide",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-03-24T13:21:52.000Z",
+  "excerpt": "Fiche incident VPLM v2025",
+  "url": "/spaces/Kirving/pages/26837116"
+ },
+ {
+  "id": "26640555",
+  "type": "page",
+  "title": "Erreur AUPL : NO CARACTER CONVERTED",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-03-24T13:23:27.000Z",
+  "excerpt": "Fiche incident VPLM - Aupl",
+  "url": "/spaces/Kirving/pages/26640555"
+ },
+ {
+  "id": "27492353",
+  "type": "page",
+  "title": "2026.03.16 - Point hebdo KAD4ALL",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-03-30T08:51:24.000Z",
+  "excerpt": "Date 2026-03-16 16h00 - 17h00",
+  "url": "/spaces/Kirving/pages/27492353"
+ },
+ {
+  "id": "28082178",
+  "type": "folder",
+  "title": "9. Dvp commercial",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-10-12T07:37:19.000Z",
+  "excerpt": "",
+  "url": "/spaces/Kirving/folder/28082178"
+ },
+ {
+  "id": "28246017",
+  "type": "page",
+  "title": "Recensement clusters d'industries",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-12-09T10:22:26.000Z",
+  "excerpt": "Groupe Contact Adresse Secteur Statut",
+  "url": "/spaces/Kirving/pages/28246017"
+ },
+ {
+  "id": "29818881",
+  "type": "page",
+  "title": "Fiche client - TESA",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-08-12T08:52:48.000Z",
+  "excerpt": "Fiche client",
+  "url": "/spaces/Kirving/pages/29818881"
+ },
+ {
+  "id": "29786114",
+  "type": "page",
+  "title": "Fiche client - EVERAXIS",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-04-02T10:23:12.000Z",
+  "excerpt": "Fiche client",
+  "url": "/spaces/Kirving/pages/29786114"
+ },
+ {
+  "id": "30113793",
+  "type": "page",
+  "title": "Fiche client - SYLEPS",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-03-19T10:59:00.000Z",
+  "excerpt": "Fiche client",
+  "url": "/spaces/Kirving/pages/30113793"
+ },
+ {
+  "id": "29786136",
+  "type": "page",
+  "title": "Fiche client - KUKA",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-04-02T12:00:02.000Z",
+  "excerpt": "Fiche client",
+  "url": "/spaces/Kirving/pages/29786136"
+ },
+ {
+  "id": "30212116",
+  "type": "page",
+  "title": "Fiche client -  HEXAGON",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-03-19T11:00:23.000Z",
+  "excerpt": "Fiche client",
+  "url": "/spaces/Kirving/pages/30212116"
+ },
+ {
+  "id": "30113812",
+  "type": "page",
+  "title": "Fiche client - RAYDIALL",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-03-19T11:00:54.000Z",
+  "excerpt": "Fiche client",
+  "url": "/spaces/Kirving/pages/30113812"
+ },
+ {
+  "id": "29949960",
+  "type": "page",
+  "title": "Fiche client - RAYMOND WEIL",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-03-19T11:01:18.000Z",
+  "excerpt": "Fiche client",
+  "url": "/spaces/Kirving/pages/29949960"
+ },
+ {
+  "id": "29786150",
+  "type": "page",
+  "title": "Fiche client - RADIALL",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-11-18T12:45:56.000Z",
+  "excerpt": "Fiche client",
+  "url": "/spaces/Kirving/pages/29786150"
+ },
+ {
+  "id": "30146580",
+  "type": "page",
+  "title": "Fiche client - ROLLIX-DEFONTAINE",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-10-16T07:11:37.000Z",
+  "excerpt": "Fiche client",
+  "url": "/spaces/Kirving/pages/30146580"
+ },
+ {
+  "id": "29786160",
+  "type": "page",
+  "title": "Fiche client - LA PIERRETTE",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-08-12T08:59:40.000Z",
+  "excerpt": "Fiche client",
+  "url": "/spaces/Kirving/pages/29786160"
+ },
+ {
+  "id": "29818923",
+  "type": "page",
+  "title": "Fiche client - CROUZET",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-04-02T14:10:22.000Z",
+  "excerpt": "Fiche client",
+  "url": "/spaces/Kirving/pages/29818923"
+ },
+ {
+  "id": "30179345",
+  "type": "page",
+  "title": "Fiche client - VCA",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-04-09T14:39:14.000Z",
+  "excerpt": "Fiche client",
+  "url": "/spaces/Kirving/pages/30179345"
+ },
+ {
+  "id": "30015492",
+  "type": "page",
+  "title": "Fiche client - PETZL",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-04-02T11:56:19.000Z",
+  "excerpt": "Fiche client",
+  "url": "/spaces/Kirving/pages/30015492"
+ },
+ {
+  "id": "29851658",
+  "type": "folder",
+  "title": "6. Référentiels partenaire",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-10-12T07:36:57.000Z",
+  "excerpt": "",
+  "url": "/spaces/Kirving/folder/29851658"
+ },
+ {
+  "id": "29851659",
+  "type": "folder",
+  "title": "Neptune",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-03-19T11:06:52.000Z",
+  "excerpt": "",
+  "url": "/spaces/Kirving/folder/29851659"
+ },
+ {
+  "id": "30146587",
+  "type": "folder",
+  "title": "UpNet",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-03-19T11:07:34.000Z",
+  "excerpt": "",
+  "url": "/spaces/Kirving/folder/30146587"
+ },
+ {
+  "id": "30179360",
+  "type": "folder",
+  "title": "Go 2 Cloud",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-03-19T11:08:40.000Z",
+  "excerpt": "",
+  "url": "/spaces/Kirving/folder/30179360"
+ },
+ {
+  "id": "29786176",
+  "type": "page",
+  "title": "Avis Google",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-03-19T15:10:05.000Z",
+  "excerpt": "Exemples d'avis clients",
+  "url": "/spaces/Kirving/pages/29786176"
+ },
+ {
+  "id": "30474251",
+  "type": "page",
+  "title": "2026-03 - Formation Confluence",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-09-22T09:53:24.000Z",
+  "excerpt": "Apprendre à manipuler Confluence",
+  "url": "/spaces/Kirving/pages/30474251"
+ },
+ {
+  "id": "32440327",
+  "type": "folder",
+  "title": "ALLIMAND",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-03-23T09:20:17.000Z",
+  "excerpt": "",
+  "url": "/spaces/Kirving/folder/32440327"
+ },
+ {
+  "id": "32604161",
+  "type": "page",
+  "title": "Fiche client - ALLIMAND",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-09-02T10:39:06.000Z",
+  "excerpt": "Fiche client",
+  "url": "/spaces/Kirving/pages/32604161"
+ },
+ {
+  "id": "32669697",
+  "type": "page",
+  "title": "2026.03.23 - Point hebdo KAD4ALL",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-03-30T08:46:41.000Z",
+  "excerpt": "Date 2026-03-23 10h30 - 11h00",
+  "url": "/spaces/Kirving/pages/32669697"
+ },
+ {
+  "id": "33587201",
+  "type": "page",
+  "title": "Code DOS pour suppression de fichiers selon ancienneté",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-03-24T13:08:18.000Z",
+  "excerpt": "Fiche - Fichier de commande DOS, client Radiall",
+  "url": "/spaces/Kirving/pages/33587201"
+ },
+ {
+  "id": "33456130",
+  "type": "page",
+  "title": "Dézip d'un fichier .jar (sans utiliser 7zip ou winrar)",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-03-24T13:12:48.000Z",
+  "excerpt": "Décompresser un fichier",
+  "url": "/spaces/Kirving/pages/33456130"
+ },
+ {
+  "id": "33456156",
+  "type": "page",
+  "title": "Copie de fichiers par ROBOCOPY",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-03-24T13:16:23.000Z",
+  "excerpt": "Robocopy copie asynchrone sans écraser",
+  "url": "/spaces/Kirving/pages/33456156"
+ },
+ {
+  "id": "33456182",
+  "type": "page",
+  "title": "Modification du niveau de trace dans console WildFly",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-03-24T13:19:01.000Z",
+  "excerpt": "Modifier les paramètres des fichiers journaux de Wildfly",
+  "url": "/spaces/Kirving/pages/33456182"
+ },
+ {
+  "id": "33161289",
+  "type": "whiteboard",
+  "title": "Stratégie",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-05-12T09:26:26.000Z",
+  "excerpt": "Modèle d'iceberg",
+  "url": "/spaces/Kirving/whiteboard/33161289"
+ },
+ {
+  "id": "33947649",
+  "type": "whiteboard",
+  "title": "Plan d'action prospection",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-08-04T09:09:02.000Z",
+  "excerpt": "Chasseur / Conseil / Commerciaux",
+  "url": "/spaces/Kirving/whiteboard/33947649"
+ },
+ {
+  "id": "36470788",
+  "type": "folder",
+  "title": "Projet IA",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-03-26T15:09:05.000Z",
+  "excerpt": "",
+  "url": "/spaces/Kirving/folder/36470788"
+ },
+ {
+  "id": "36601874",
+  "type": "whiteboard",
+  "title": "Analyse SWOT (PLM)",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-03-26T16:17:04.000Z",
+  "excerpt": "Spécialiste PLM & GED",
+  "url": "/spaces/Kirving/whiteboard/36601874"
+ },
+ {
+  "id": "36896772",
+  "type": "page",
+  "title": "2026.03.26_Echange Neptune",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-04-17T13:42:00.000Z",
+  "excerpt": "Pré-cadrage refonte site Kirving",
+  "url": "/spaces/Kirving/pages/36896772"
+ },
+ {
+  "id": "37617665",
+  "type": "page",
+  "title": "Import d'un modèle de donnée client sur une VM Audros",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-10-12T09:58:11.000Z",
+  "excerpt": "Récupérer un modèle de donnée client",
+  "url": "/spaces/Kirving/pages/37617665"
+ },
+ {
+  "id": "38273025",
+  "type": "page",
+  "title": "2026.03.30 - Point hebdo KAD4ALL",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-03-30T08:59:11.000Z",
+  "excerpt": "Date 2026-03-30 10h30 - 11h00",
+  "url": "/spaces/Kirving/pages/38273025"
+ },
+ {
+  "id": "38273039",
+  "type": "folder",
+  "title": "Documentations",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-03-30T13:56:10.000Z",
+  "excerpt": "",
+  "url": "/spaces/Kirving/folder/38273039"
+ },
+ {
+  "id": "39485442",
+  "type": "page",
+  "title": "Cafetière Delonghi - Maestosa EPAM 960.75.GLM Noir",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-05-18T08:01:14.000Z",
+  "excerpt": "Fiche équipement",
+  "url": "/spaces/Kirving/pages/39485442"
+ },
+ {
+  "id": "39485450",
+  "type": "page",
+  "title": "Documentation technique",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-04-13T08:08:08.000Z",
+  "excerpt": "KAD4ALL application web full stack de gestion de fichiers CAO",
+  "url": "/spaces/Kirving/pages/39485450"
+ },
+ {
+  "id": "39780372",
+  "type": "folder",
+  "title": "KAD4ALL - Dvp Commercial",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-04-01T11:32:54.000Z",
+  "excerpt": "",
+  "url": "/spaces/Kirving/folder/39780372"
+ },
+ {
+  "id": "39387158",
+  "type": "folder",
+  "title": "Prospection",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-04-01T11:33:28.000Z",
+  "excerpt": "",
+  "url": "/spaces/Kirving/folder/39387158"
+ },
+ {
+  "id": "39583763",
+  "type": "folder",
+  "title": "Référencement & Site web",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-04-01T11:36:18.000Z",
+  "excerpt": "",
+  "url": "/spaces/Kirving/folder/39583763"
+ },
+ {
+  "id": "39485476",
+  "type": "page",
+  "title": "Présentation KAD4ALL",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-04-10T15:22:05.000Z",
+  "excerpt": "Accédez instantanément à vos données CAO",
+  "url": "/spaces/Kirving/pages/39485476"
+ },
+ {
+  "id": "39387173",
+  "type": "page",
+  "title": "Charte graphique Kirving",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-10-28T13:47:40.000Z",
+  "excerpt": "Couleurs CMJN/RVB/Hex",
+  "url": "/spaces/Kirving/pages/39387173"
+ },
+ {
+  "id": "39976961",
+  "type": "page",
+  "title": "2026.04.01 - Point EVOL  KAD4ALL",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-04-21T14:17:39.000Z",
+  "excerpt": "Réunion suite Demo Client",
+  "url": "/spaces/Kirving/pages/39976961"
+ },
+ {
+  "id": "40697857",
+  "type": "folder",
+  "title": "Euro Jabelmann - VISIATIV",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-04-02T10:54:36.000Z",
+  "excerpt": "",
+  "url": "/spaces/Kirving/folder/40697857"
+ },
+ {
+  "id": "40566786",
+  "type": "page",
+  "title": "Fiche client - Euro Jabelmann",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-04-02T11:00:31.000Z",
+  "excerpt": "Fiche client",
+  "url": "/spaces/Kirving/pages/40566786"
+ },
+ {
+  "id": "41025537",
+  "type": "page",
+  "title": "Plaquette",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-04-10T13:01:45.000Z",
+  "excerpt": "Reste à faire : slogans, flyers",
+  "url": "/spaces/Kirving/pages/41025537"
+ },
+ {
+  "id": "44400641",
+  "type": "page",
+  "title": "Utilisation GIT VCA",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-04-09T12:37:47.000Z",
+  "excerpt": "GitLab Richemont",
+  "url": "/spaces/Kirving/pages/44400641"
+ },
+ {
+  "id": "46628876",
+  "type": "page",
+  "title": "2026.04.13 - Point hebdo KAD4ALL",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-04-20T09:02:56.000Z",
+  "excerpt": "Date 2026-04-13 10h00-11h00",
+  "url": "/spaces/Kirving/pages/46628876"
+ },
+ {
+  "id": "46628883",
+  "type": "page",
+  "title": "Documentations techniques .NET",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-05-07T09:36:16.000Z",
+  "excerpt": "DAT KAD4ALL",
+  "url": "/spaces/Kirving/pages/46628883"
+ },
+ {
+  "id": "49872914",
+  "type": "page",
+  "title": "Cibles Mountain Planet",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-04-22T12:47:53.000Z",
+  "excerpt": "",
+  "url": "/spaces/Kirving/pages/49872914"
+ },
+ {
+  "id": "50364417",
+  "type": "page",
+  "title": "2026.04.17 - Point Evolution KAD4ALL",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-05-20T07:27:18.000Z",
+  "excerpt": "Date 17/04/26",
+  "url": "/spaces/Kirving/pages/50364417"
+ },
+ {
+  "id": "51347457",
+  "type": "page",
+  "title": "2026.04.20 - Point hebdo KAD4ALL",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-04-27T08:31:21.000Z",
+  "excerpt": "Date 2026-04-20",
+  "url": "/spaces/Kirving/pages/51347457"
+ },
+ {
+  "id": "51511310",
+  "type": "whiteboard",
+  "title": "Diagramme de flux Réseaux",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-09-25T06:55:32.000Z",
+  "excerpt": "Admin + Modifier VB .NET, Service Windows",
+  "url": "/spaces/Kirving/whiteboard/51511310"
+ },
+ {
+  "id": "54427655",
+  "type": "page",
+  "title": "Maquette v1 - Remarques",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-04-24T13:16:00.000Z",
+  "excerpt": "Couleurs et disposition conformes",
+  "url": "/spaces/Kirving/pages/54427655"
+ },
+ {
+  "id": "55869441",
+  "type": "page",
+  "title": "2026.04.27 - Point hebdo KAD4ALL",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-04-27T08:32:43.000Z",
+  "excerpt": "Date 2026-04-27",
+  "url": "/spaces/Kirving/pages/55869441"
+ },
+ {
+  "id": "59768843",
+  "type": "page",
+  "title": "2026.05.04 - Point hebdo KAD4ALL",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-05-11T08:15:09.000Z",
+  "excerpt": "Date 2026-05-04",
+  "url": "/spaces/Kirving/pages/59768843"
+ },
+ {
+  "id": "60751875",
+  "type": "folder",
+  "title": "Projets EVERAXIS",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-05-05T15:21:29.000Z",
+  "excerpt": "",
+  "url": "/spaces/Kirving/folder/60751875"
+ },
+ {
+  "id": "60522501",
+  "type": "folder",
+  "title": "Audros INDE",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-05-05T15:07:33.000Z",
+  "excerpt": "",
+  "url": "/spaces/Kirving/folder/60522501"
+ },
+ {
+  "id": "60063760",
+  "type": "folder",
+  "title": "2. Conception",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-05-05T15:10:43.000Z",
+  "excerpt": "",
+  "url": "/spaces/Kirving/folder/60063760"
+ },
+ {
+  "id": "60129297",
+  "type": "folder",
+  "title": "1.Ateliers",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-05-05T15:09:13.000Z",
+  "excerpt": "",
+  "url": "/spaces/Kirving/folder/60129297"
+ },
+ {
+  "id": "60129299",
+  "type": "folder",
+  "title": "2.Fichiers",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-05-05T15:09:22.000Z",
+  "excerpt": "",
+  "url": "/spaces/Kirving/folder/60129299"
+ },
+ {
+  "id": "60227595",
+  "type": "folder",
+  "title": "3.Autres",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-05-05T15:09:36.000Z",
+  "excerpt": "",
+  "url": "/spaces/Kirving/folder/60227595"
+ },
+ {
+  "id": "60096531",
+  "type": "folder",
+  "title": "4.Livrables",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-05-05T15:09:46.000Z",
+  "excerpt": "",
+  "url": "/spaces/Kirving/folder/60096531"
+ },
+ {
+  "id": "60096533",
+  "type": "folder",
+  "title": "3. Réalisation et tests",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-05-05T15:11:11.000Z",
+  "excerpt": "",
+  "url": "/spaces/Kirving/folder/60096533"
+ },
+ {
+  "id": "60653575",
+  "type": "folder",
+  "title": "4. Recette client",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-05-05T15:11:30.000Z",
+  "excerpt": "",
+  "url": "/spaces/Kirving/folder/60653575"
+ },
+ {
+  "id": "60719108",
+  "type": "folder",
+  "title": "5. Déploiement",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-05-05T15:11:51.000Z",
+  "excerpt": "",
+  "url": "/spaces/Kirving/folder/60719108"
+ },
+ {
+  "id": "60096585",
+  "type": "page",
+  "title": "Fichet de poste – Alternant Support Commercial & Marketing",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-05-06T08:01:33.000Z",
+  "excerpt": "Alternant Support Commercial & Marketing (BtoB technique)",
+  "url": "/spaces/Kirving/pages/60096585"
+ },
+ {
+  "id": "61276162",
+  "type": "page",
+  "title": "Formulaire - IA",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-06-04T09:28:06.000Z",
+  "excerpt": "Approbateur / Relecteurs / RàF",
+  "url": "/spaces/Kirving/pages/61276162"
+ },
+ {
+  "id": "60686367",
+  "type": "page",
+  "title": "Spécifications paramétrage Audros",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-05-18T12:24:10.000Z",
+  "excerpt": "Groupe INDE, projets FRANCE et INDE",
+  "url": "/spaces/Kirving/pages/60686367"
+ },
+ {
+  "id": "60555308",
+  "type": "folder",
+  "title": "VPLM 11",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-05-06T09:25:43.000Z",
+  "excerpt": "",
+  "url": "/spaces/Kirving/folder/60555308"
+ },
+ {
+  "id": "61177876",
+  "type": "page",
+  "title": "Doc Administrateur VPLM 11",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-05-06T09:27:39.000Z",
+  "excerpt": "",
+  "url": "/spaces/Kirving/pages/61177876"
+ },
+ {
+  "id": "62652420",
+  "type": "page",
+  "title": "2026.05.11 - Point hebdo KAD4ALL",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-05-18T08:28:58.000Z",
+  "excerpt": "Date 2026-05-11",
+  "url": "/spaces/Kirving/pages/62652420"
+ },
+ {
+  "id": "64258049",
+  "type": "folder",
+  "title": "Projet - Apps Intranet",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-05-12T08:25:54.000Z",
+  "excerpt": "",
+  "url": "/spaces/Kirving/folder/64258049"
+ },
+ {
+  "id": "64290817",
+  "type": "page",
+  "title": "2025.10.30 - CR Crouzet Apps Intranet",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-05-12T08:57:40.000Z",
+  "excerpt": "Réunion introductive",
+  "url": "/spaces/Kirving/pages/64290817"
+ },
+ {
+  "id": "64258055",
+  "type": "page",
+  "title": "2026.02.09 - CR Crouzet Apps Intranet",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-05-12T09:02:04.000Z",
+  "excerpt": "Présentation de l'architecture & avancement",
+  "url": "/spaces/Kirving/pages/64258055"
+ },
+ {
+  "id": "64520196",
+  "type": "page",
+  "title": "2026.05.06 - CR Crouzet Apps Intranet",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-05-12T09:04:44.000Z",
+  "excerpt": "Pré-cadrage & avancement",
+  "url": "/spaces/Kirving/pages/64520196"
+ },
+ {
+  "id": "64815105",
+  "type": "page",
+  "title": "NetSuite - ERP Visiativ - Saisie mensuelle des heures",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-11-27T09:50:17.000Z",
+  "excerpt": "Resource Allocations, Time & Expenses",
+  "url": "/spaces/Kirving/pages/64815105"
+ },
+ {
+  "id": "67272709",
+  "type": "page",
+  "title": "2026.05.18 - Point hebdo KAD4ALL",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-05-26T13:00:20.000Z",
+  "excerpt": "Date 2026-05-18",
+  "url": "/spaces/Kirving/pages/67272709"
+ },
+ {
+  "id": "67338259",
+  "type": "page",
+  "title": "AUPL's",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-05-18T12:55:18.000Z",
+  "excerpt": "",
+  "url": "/spaces/Kirving/pages/67338259"
+ },
+ {
+  "id": "68943888",
+  "type": "page",
+  "title": "Analyse d'impact cycle de vie",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-05-21T07:54:33.000Z",
+  "excerpt": "ITEM_PRODUCT statuts, scripts",
+  "url": "/spaces/Kirving/pages/68943888"
+ },
+ {
+  "id": "68911125",
+  "type": "page",
+  "title": "Pricing & Editions KAD4ALL",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-10-28T13:45:38.000Z",
+  "excerpt": "Standard, frais de paramétrage et installation",
+  "url": "/spaces/Kirving/pages/68911125"
+ },
+ {
+  "id": "70483969",
+  "type": "page",
+  "title": "2026.05.21 - Point Evol Demo KAD4ALL",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-08-17T08:15:28.000Z",
+  "excerpt": "Réunion Evol version demo",
+  "url": "/spaces/Kirving/pages/70483969"
+ },
+ {
+  "id": "73302017",
+  "type": "page",
+  "title": "2026.05.26 - Point hebdo KAD4ALL",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-06-01T08:29:50.000Z",
+  "excerpt": "Date 2026-05-26",
+  "url": "/spaces/Kirving/pages/73302017"
+ },
+ {
+  "id": "76414977",
+  "type": "page",
+  "title": "2026.06.01 - Point hebdo KAD4ALL",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-06-08T08:28:30.000Z",
+  "excerpt": "Date 2026-06-01",
+  "url": "/spaces/Kirving/pages/76414977"
+ },
+ {
+  "id": "79298594",
+  "type": "page",
+  "title": "Documentations Technique",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-06-11T07:53:53.000Z",
+  "excerpt": "OGP (Outil de Gestion de Projets)",
+  "url": "/spaces/Kirving/pages/79298594"
+ },
+ {
+  "id": "80838657",
+  "type": "page",
+  "title": "2026.06.08 - Point hebdo KAD4ALL",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-06-15T11:23:34.000Z",
+  "excerpt": "Date 2026-06-08",
+  "url": "/spaces/Kirving/pages/80838657"
+ },
+ {
+  "id": "80969731",
+  "type": "page",
+  "title": "Maximum number of simultaneous sessions has been reached",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-06-08T09:19:13.000Z",
+  "excerpt": "Visiativ PLM Desktop licences audros.lic",
+  "url": "/spaces/Kirving/pages/80969731"
+ },
+ {
+  "id": "80904198",
+  "type": "folder",
+  "title": "CR IA",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-06-08T12:19:34.000Z",
+  "excerpt": "",
+  "url": "/spaces/Kirving/folder/80904198"
+ },
+ {
+  "id": "80576536",
+  "type": "page",
+  "title": "Créer un ou des raccourci(s) sur le bureau utilisateur pour accéder à plusieurs environnements (Prod, Dev, Qual..etc).",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-06-08T14:31:13.000Z",
+  "excerpt": "Copie du raccourci Visiativ PLM Desktop",
+  "url": "/spaces/Kirving/pages/80576536"
+ },
+ {
+  "id": "82116609",
+  "type": "page",
+  "title": "Analyse script suite à la migration v2025",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-06-12T15:13:29.000Z",
+  "excerpt": "inRef_CAD.au, aftCrProj.au",
+  "url": "/spaces/Kirving/pages/82116609"
+ },
+ {
+  "id": "83263490",
+  "type": "page",
+  "title": "Documentations Utilisateurs",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-06-15T07:51:14.000Z",
+  "excerpt": "OGP outil de gestion de projets interne",
+  "url": "/spaces/Kirving/pages/83263490"
+ },
+ {
+  "id": "84639746",
+  "type": "page",
+  "title": "2026.06.15 - Point hebdo KAD4ALL",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-06-22T08:07:56.000Z",
+  "excerpt": "Date 2026-06-15",
+  "url": "/spaces/Kirving/pages/84639746"
+ },
+ {
+  "id": "88309763",
+  "type": "page",
+  "title": "2026.06.22 - Point hebdo KAD4ALL",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-06-29T08:11:16.000Z",
+  "excerpt": "Date 2026-06-22",
+  "url": "/spaces/Kirving/pages/88309763"
+ },
+ {
+  "id": "87818254",
+  "type": "page",
+  "title": "Formulaire - Dev. Apps.",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-06-22T10:22:21.000Z",
+  "excerpt": "4 parcours",
+  "url": "/spaces/Kirving/pages/87818254"
+ },
+ {
+  "id": "91914242",
+  "type": "page",
+  "title": "2026.06.29 - Point hebdo KAD4ALL",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-07-06T08:22:31.000Z",
+  "excerpt": "Date 2026-06-29",
+  "url": "/spaces/Kirving/pages/91914242"
+ },
+ {
+  "id": "93978625",
+  "type": "page",
+  "title": "Tickets VCA Gaëtan Sprint 2",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-07-07T14:32:48.000Z",
+  "excerpt": "Ticket 236300 attribut Synchro SAP",
+  "url": "/spaces/Kirving/pages/93978625"
+ },
+ {
+  "id": "94273538",
+  "type": "page",
+  "title": "Tickets VCA Mehdi Sprint 2",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-07-10T08:23:38.000Z",
+  "excerpt": "Ticket 234440 copie ITEM_PRODUCT",
+  "url": "/spaces/Kirving/pages/94273538"
+ },
+ {
+  "id": "96141314",
+  "type": "page",
+  "title": "2026.07.06 - Point hebdo KAD4ALL",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-07-06T08:14:29.000Z",
+  "excerpt": "Réunion de suivi hebdomadaire",
+  "url": "/spaces/Kirving/pages/96141314"
+ },
+ {
+  "id": "101482498",
+  "type": "folder",
+  "title": "Projet Orion",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-07-16T13:06:01.000Z",
+  "excerpt": "",
+  "url": "/spaces/Kirving/folder/101482498"
+ },
+ {
+  "id": "101613570",
+  "type": "folder",
+  "title": "Orion - Sprint 1",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-07-16T13:06:22.000Z",
+  "excerpt": "",
+  "url": "/spaces/Kirving/folder/101613570"
+ },
+ {
+  "id": "101646339",
+  "type": "folder",
+  "title": "Orion - Sprint 2",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-07-16T13:06:40.000Z",
+  "excerpt": "",
+  "url": "/spaces/Kirving/folder/101646339"
+ },
+ {
+  "id": "101679106",
+  "type": "folder",
+  "title": "Documentation VCA",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-07-16T13:07:24.000Z",
+  "excerpt": "",
+  "url": "/spaces/Kirving/folder/101679106"
+ },
+ {
+  "id": "101646341",
+  "type": "page",
+  "title": "#236370 - Intégration des attributs à Orion pour SAP",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-08-12T07:57:08.000Z",
+  "excerpt": "Contrôle de complétude des attributs PF avant envoi SAP",
+  "url": "/spaces/Kirving/pages/101646341"
+ },
+ {
+  "id": "101449736",
+  "type": "page",
+  "title": "#236371 - Synchronisation des objets Matière entre SAP et Orion",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-07-20T13:14:54.000Z",
+  "excerpt": "Synchronisation Matière SAP/Orion",
+  "url": "/spaces/Kirving/pages/101449736"
+ },
+ {
+  "id": "103284737",
+  "type": "page",
+  "title": "2026.07.20 - Point hebdo KAD4ALL",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-07-22T13:02:50.000Z",
+  "excerpt": "Réunion de suivi hebdomadaire",
+  "url": "/spaces/Kirving/pages/103284737"
+ },
+ {
+  "id": "104136705",
+  "type": "page",
+  "title": "#236301 - Material Grid",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-08-24T17:19:49.000Z",
+  "excerpt": "Affichage des matières sur les composants de fabrication et les PF",
+  "url": "/spaces/Kirving/pages/104136705"
+ },
+ {
+  "id": "106070019",
+  "type": "page",
+  "title": "Etat / Réserve de déploiement Sprint 2",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-07-24T12:16:39.000Z",
+  "excerpt": "Ticket #234440 Good !",
+  "url": "/spaces/Kirving/pages/106070019"
+ },
+ {
+  "id": "108331009",
+  "type": "page",
+  "title": "2026.07.27 - Point hebdo KAD4ALL",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-07-29T08:55:19.000Z",
+  "excerpt": "Réunion de suivi hebdomadaire",
+  "url": "/spaces/Kirving/pages/108331009"
+ },
+ {
+  "id": "108363781",
+  "type": "page",
+  "title": "CR Point IA 27/07",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-07-27T08:24:47.000Z",
+  "excerpt": "RAG fonctionnel sur la documentation Audros",
+  "url": "/spaces/Kirving/pages/108363781"
+ },
+ {
+  "id": "110657540",
+  "type": "page",
+  "title": "Documentation Gestion des évènements de dossiers ADMIN",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-08-06T13:12:03.000Z",
+  "excerpt": "KAD4ALL ADMIN gestion de dossier",
+  "url": "/spaces/Kirving/pages/110657540"
+ },
+ {
+  "id": "112459778",
+  "type": "page",
+  "title": "2026.08.03 - Point hebdo KAD4ALL",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-08-03T08:17:24.000Z",
+  "excerpt": "Réunion de suivi hebdomadaire",
+  "url": "/spaces/Kirving/pages/112459778"
+ },
+ {
+  "id": "113639425",
+  "type": "page",
+  "title": "SolidWorks - Eviter l'expiration de la licence dans une VM",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-08-04T13:58:15.000Z",
+  "excerpt": "Licence SLW expirée au premier démarrage",
+  "url": "/spaces/Kirving/pages/113639425"
+ },
+ {
+  "id": "113606659",
+  "type": "page",
+  "title": "VM's de références",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-08-04T14:00:54.000Z",
+  "excerpt": "Sharepoint Visiativ",
+  "url": "/spaces/Kirving/pages/113606659"
+ },
+ {
+  "id": "118751233",
+  "type": "page",
+  "title": "2026.08.17 - Point hebdo KAD4ALL",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-09-14T08:03:40.000Z",
+  "excerpt": "Réunion de suivi hebdomadaire",
+  "url": "/spaces/Kirving/pages/118751233"
+ },
+ {
+  "id": "120291329",
+  "type": "folder",
+  "title": "6. REX",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-08-20T11:35:15.000Z",
+  "excerpt": "",
+  "url": "/spaces/Kirving/folder/120291329"
+ },
+ {
+  "id": "121307138",
+  "type": "page",
+  "title": "2026.08.24 - Point hebdo KAD4ALL",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-09-14T08:03:37.000Z",
+  "excerpt": "Réunion de suivi hebdomadaire",
+  "url": "/spaces/Kirving/pages/121307138"
+ },
+ {
+  "id": "122028033",
+  "type": "page",
+  "title": "Test - Back",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-09-23T14:58:16.000Z",
+  "excerpt": "Test agent arrêté (31 Aout 2026)",
+  "url": "/spaces/Kirving/pages/122028033"
+ },
+ {
+  "id": "122585089",
+  "type": "live_doc",
+  "title": "CR Point IA 25/08",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-08-25T09:00:51.000Z",
+  "excerpt": "PLM Prime : question sur la table statut",
+  "url": "/spaces/Kirving/pages/122585089"
+ },
+ {
+  "id": "123371521",
+  "type": "page",
+  "title": "Activation des traces pour le support - Base de donnes",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-08-26T09:21:51.000Z",
+  "excerpt": "Modifier les paramètres des fichiers journaux base de données",
+  "url": "/spaces/Kirving/pages/123371521"
+ },
+ {
+  "id": "123961345",
+  "type": "page",
+  "title": "Mettre en place un versionnage d'attachement",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-09-15T13:31:06.000Z",
+  "excerpt": "Méthode pour versionner les attachements",
+  "url": "/spaces/Kirving/pages/123961345"
+ },
+ {
+  "id": "124551177",
+  "type": "folder",
+  "title": "Projet TMA",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-10-22T14:22:56.000Z",
+  "excerpt": "",
+  "url": "/spaces/Kirving/folder/124551177"
+ },
+ {
+  "id": "124583942",
+  "type": "page",
+  "title": "Extraire les statistiques CRE",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-08-28T08:45:59.000Z",
+  "excerpt": "creStatLabo.au crée un fichier XLSX",
+  "url": "/spaces/Kirving/pages/124583942"
+ },
+ {
+  "id": "124846086",
+  "type": "folder",
+  "title": "Tickets - TMA",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-08-28T08:49:36.000Z",
+  "excerpt": "",
+  "url": "/spaces/Kirving/folder/124846086"
+ },
+ {
+  "id": "124846088",
+  "type": "page",
+  "title": "APPS:Problème d'édition des attachements depuis les apps",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-09-02T07:48:22.000Z",
+  "excerpt": "Erreur aws.au AW_editAttachment",
+  "url": "/spaces/Kirving/pages/124846088"
+ },
+ {
+  "id": "124649491",
+  "type": "page",
+  "title": "Attribution des rôles aux groupes/niveaux",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-08-28T09:11:54.000Z",
+  "excerpt": "ModelShape onglet permissions",
+  "url": "/spaces/Kirving/pages/124649491"
+ },
+ {
+  "id": "124649499",
+  "type": "page",
+  "title": "Taille autorisée des attachements sur le desktop",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-09-02T07:47:42.000Z",
+  "excerpt": "audros.explorer.maxFileSize",
+  "url": "/spaces/Kirving/pages/124649499"
+ },
+ {
+  "id": "125796354",
+  "type": "live_doc",
+  "title": "CR Point IA 31/08",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-08-31T07:28:29.000Z",
+  "excerpt": "RAG : gestion du contexte",
+  "url": "/spaces/Kirving/pages/125796354"
+ },
+ {
+  "id": "125894686",
+  "type": "page",
+  "title": "CADi : Rangement des eléments CAO",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-08-31T08:24:09.000Z",
+  "excerpt": "ORA-00942: table or view does not exist",
+  "url": "/spaces/Kirving/pages/125894686"
+ },
+ {
+  "id": "125829152",
+  "type": "page",
+  "title": "2026.08.31 - Point hebdo KAD4ALL",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-09-14T08:03:45.000Z",
+  "excerpt": "Réunion de suivi hebdomadaire",
+  "url": "/spaces/Kirving/pages/125829152"
+ },
+ {
+  "id": "125763639",
+  "type": "page",
+  "title": "Donner à un utilisateur l'accès à une app",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-08-31T12:28:23.000Z",
+  "excerpt": "Lien concerne ds_concern",
+  "url": "/spaces/Kirving/pages/125763639"
+ },
+ {
+  "id": "127991809",
+  "type": "page",
+  "title": "Pitch entreprise",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-10-29T14:20:17.000Z",
+  "excerpt": "Promesse, métier, différence",
+  "url": "/spaces/Kirving/pages/127991809"
+ },
+ {
+  "id": "129368069",
+  "type": "page",
+  "title": "2026.09.07 - Point hebdo KAD4ALL",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-09-14T08:07:41.000Z",
+  "excerpt": "Réunion de suivi hebdomadaire",
+  "url": "/spaces/Kirving/pages/129368069"
+ },
+ {
+  "id": "129794049",
+  "type": "live_doc",
+  "title": "CR Point IA 07/09",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-09-07T13:04:00.000Z",
+  "excerpt": "PLM Prime, RAG Audros",
+  "url": "/spaces/Kirving/pages/129794049"
+ },
+ {
+  "id": "130220033",
+  "type": "folder",
+  "title": "POC Haute Joaillerie",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-09-08T09:29:06.000Z",
+  "excerpt": "",
+  "url": "/spaces/Kirving/folder/130220033"
+ },
+ {
+  "id": "129368088",
+  "type": "page",
+  "title": "Tickets VCA Gaëtan 238893",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-09-10T14:03:18.000Z",
+  "excerpt": "Répétitions et déclinaisons d'une Pièce unitaire",
+  "url": "/spaces/Kirving/pages/129368088"
+ },
+ {
+  "id": "130220035",
+  "type": "page",
+  "title": "Reprise après arrêt : réindexation du delta",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-09-09T09:02:13.000Z",
+  "excerpt": "KAD4ALL_agent FileSystemWatcher",
+  "url": "/spaces/Kirving/pages/130220035"
+ },
+ {
+  "id": "130613251",
+  "type": "page",
+  "title": "Gestion des évènements de dossiers et journalisation du service",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-09-09T08:50:13.000Z",
+  "excerpt": "KAD4ALL Admin",
+  "url": "/spaces/Kirving/pages/130613251"
+ },
+ {
+  "id": "131006473",
+  "type": "page",
+  "title": "#234995 : POC HJO - Création d'une classe Pièce Unitaire",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-09-09T07:58:07.000Z",
+  "excerpt": "Copie de la classe Produit fini",
+  "url": "/spaces/Kirving/pages/131006473"
+ },
+ {
+  "id": "130908188",
+  "type": "page",
+  "title": "#236047 : Coquilles d'objet documentaire sous les dossiers documentaires de Pièce unitaires",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-09-09T07:56:44.000Z",
+  "excerpt": "VPLM 2024.X",
+  "url": "/spaces/Kirving/pages/130908188"
+ },
+ {
+  "id": "131596294",
+  "type": "page",
+  "title": "#236049 : Ajout fabricant à CAO Neutre",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-09-09T08:28:48.000Z",
+  "excerpt": "Pointeur Fournisseur sur CAO Neutre",
+  "url": "/spaces/Kirving/pages/131596294"
+ },
+ {
+  "id": "131825668",
+  "type": "page",
+  "title": "Liasse de Plan",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-10-22T08:37:48.000Z",
+  "excerpt": "Plans PDF d'un assemblage SolidWorks",
+  "url": "/spaces/Kirving/pages/131825668"
+ },
+ {
+  "id": "135036929",
+  "type": "page",
+  "title": "2026.09.14 - Point hebdo KAD4ALL",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-10-05T08:07:38.000Z",
+  "excerpt": "Réunion de suivi hebdomadaire",
+  "url": "/spaces/Kirving/pages/135036929"
+ },
+ {
+  "id": "136937473",
+  "type": "folder",
+  "title": "Projet Odyssée (PlanView/Orion)",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-09-16T08:20:47.000Z",
+  "excerpt": "",
+  "url": "/spaces/Kirving/folder/136937473"
+ },
+ {
+  "id": "136970241",
+  "type": "page",
+  "title": "Coproj Odyssée - 16/09/2026",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-09-16T08:34:20.000Z",
+  "excerpt": "Mapping PlanView vers Orion",
+  "url": "/spaces/Kirving/pages/136970241"
+ },
+ {
+  "id": "137199624",
+  "type": "folder",
+  "title": "Projet connecteur Orion/SAP",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-09-16T14:09:26.000Z",
+  "excerpt": "",
+  "url": "/spaces/Kirving/folder/137199624"
+ },
+ {
+  "id": "138149889",
+  "type": "page",
+  "title": "Offre Irrésistible IA",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-10-07T15:18:28.000Z",
+  "excerpt": "Cibler une problématique et proposer une réponse",
+  "url": "/spaces/Kirving/pages/138149889"
+ },
+ {
+  "id": "138608641",
+  "type": "page",
+  "title": "Tickets VCA Gaëtan 235004 : Notifications",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-10-08T08:57:34.000Z",
+  "excerpt": "Notifier les contacts de l'évolution du statut",
+  "url": "/spaces/Kirving/pages/138608641"
+ },
+ {
+  "id": "139755522",
+  "type": "live_doc",
+  "title": "CR Point IA 21/09",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-09-21T07:28:13.000Z",
+  "excerpt": "Rag Audros : page login",
+  "url": "/spaces/Kirving/pages/139755522"
+ },
+ {
+  "id": "139952155",
+  "type": "page",
+  "title": "2026.09.21 - Point hebdo KAD4ALL",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-10-05T08:07:31.000Z",
+  "excerpt": "Réunion de suivi hebdomadaire",
+  "url": "/spaces/Kirving/pages/139952155"
+ },
+ {
+  "id": "140836869",
+  "type": "page",
+  "title": "2026-09 - Formation JSM : Niveau 1",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-10-08T14:40:59.000Z",
+  "excerpt": "Jira Service Management",
+  "url": "/spaces/Kirving/pages/140836869"
+ },
+ {
+  "id": "141361157",
+  "type": "folder",
+  "title": "Prospection IA",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-09-22T13:21:08.000Z",
+  "excerpt": "",
+  "url": "/spaces/Kirving/folder/141361157"
+ },
+ {
+  "id": "141131792",
+  "type": "live_doc",
+  "title": "Point Prospect IA 22/09",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-09-22T15:17:23.000Z",
+  "excerpt": "Commencement prospection IA, RAG",
+  "url": "/spaces/Kirving/pages/141131792"
+ },
+ {
+  "id": "143032322",
+  "type": "page",
+  "title": "Gestion multiple de base de données",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-10-22T07:43:15.000Z",
+  "excerpt": "KAD4ALL Admin",
+  "url": "/spaces/Kirving/pages/143032322"
+ },
+ {
+  "id": "143327261",
+  "type": "folder",
+  "title": "ADMIN",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-09-24T15:07:11.000Z",
+  "excerpt": "",
+  "url": "/spaces/Kirving/folder/143327261"
+ },
+ {
+  "id": "145522689",
+  "type": "page",
+  "title": "Roadmap KAD4ALL",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-09-28T09:51:02.000Z",
+  "excerpt": "Fonctionnalités futures",
+  "url": "/spaces/Kirving/pages/145522689"
+ },
+ {
+  "id": "148537346",
+  "type": "live_doc",
+  "title": "CR Point IA 05/10",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-10-05T07:46:40.000Z",
+  "excerpt": "RAG : doc confluence implémentés",
+  "url": "/spaces/Kirving/pages/148537346"
+ },
+ {
+  "id": "148602942",
+  "type": "page",
+  "title": "2026.10.05 - Point hebdo KAD4ALL",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-10-05T08:17:03.000Z",
+  "excerpt": "Réunion de suivi hebdomadaire",
+  "url": "/spaces/Kirving/pages/148602942"
+ },
+ {
+  "id": "150536194",
+  "type": "page",
+  "title": "Problème de connexions sur le Desktop en V2025",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-10-08T08:53:53.000Z",
+  "excerpt": "fonction enrichie : lancement annulé",
+  "url": "/spaces/Kirving/pages/150536194"
+ },
+ {
+  "id": "150765570",
+  "type": "folder",
+  "title": "Projets ROLLIX",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-10-07T14:02:18.000Z",
+  "excerpt": "",
+  "url": "/spaces/Kirving/folder/150765570"
+ },
+ {
+  "id": "150863873",
+  "type": "folder",
+  "title": "PLM2025.Migration 2025.1",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-10-07T14:04:00.000Z",
+  "excerpt": "",
+  "url": "/spaces/Kirving/folder/150863873"
+ },
+ {
+  "id": "150864077",
+  "type": "folder",
+  "title": "PLM2025.2. Conception",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-10-07T14:04:04.000Z",
+  "excerpt": "",
+  "url": "/spaces/Kirving/folder/150864077"
+ },
+ {
+  "id": "150864119",
+  "type": "folder",
+  "title": "PLM2025.3.Autres",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-10-07T14:04:05.000Z",
+  "excerpt": "",
+  "url": "/spaces/Kirving/folder/150864119"
+ },
+ {
+  "id": "150864087",
+  "type": "folder",
+  "title": "PLM2025.2.Fichiers",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-10-07T14:04:05.000Z",
+  "excerpt": "",
+  "url": "/spaces/Kirving/folder/150864087"
+ },
+ {
+  "id": "150864082",
+  "type": "folder",
+  "title": "PLM2025.1.Ateliers",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-10-07T14:04:05.000Z",
+  "excerpt": "",
+  "url": "/spaces/Kirving/folder/150864082"
+ },
+ {
+  "id": "150864189",
+  "type": "folder",
+  "title": "PLM2025.6. REX",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-10-07T14:04:06.000Z",
+  "excerpt": "",
+  "url": "/spaces/Kirving/folder/150864189"
+ },
+ {
+  "id": "150864184",
+  "type": "folder",
+  "title": "PLM2025.5. Déploiement",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-10-07T14:04:06.000Z",
+  "excerpt": "",
+  "url": "/spaces/Kirving/folder/150864184"
+ },
+ {
+  "id": "150864179",
+  "type": "folder",
+  "title": "PLM2025.4. Recette client",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-10-07T14:04:06.000Z",
+  "excerpt": "",
+  "url": "/spaces/Kirving/folder/150864179"
+ },
+ {
+  "id": "150864174",
+  "type": "folder",
+  "title": "PLM2025.3. Réalisation et tests",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-10-07T14:04:06.000Z",
+  "excerpt": "",
+  "url": "/spaces/Kirving/folder/150864174"
+ },
+ {
+  "id": "150864124",
+  "type": "folder",
+  "title": "PLM2025.4.Livrables",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-10-07T14:04:06.000Z",
+  "excerpt": "",
+  "url": "/spaces/Kirving/folder/150864124"
+ },
+ {
+  "id": "150765588",
+  "type": "page",
+  "title": "Migration - Anderson",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-10-07T14:19:24.000Z",
+  "excerpt": "Nouveau serveur Prod BE",
+  "url": "/spaces/Kirving/pages/150765588"
+ },
+ {
+  "id": "150306823",
+  "type": "page",
+  "title": "Installation + Migration - Allan (02/10/2026)",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-10-07T14:20:30.000Z",
+  "excerpt": "Reste à faire : aupls, menus, images, metamodel, licences",
+  "url": "/spaces/Kirving/pages/150306823"
+ },
+ {
+  "id": "151355393",
+  "type": "page",
+  "title": "LinkedIn",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-12-07T12:42:31.000Z",
+  "excerpt": "Réponses prospection",
+  "url": "/spaces/Kirving/pages/151355393"
+ },
+ {
+  "id": "153125020",
+  "type": "page",
+  "title": "Vue d'ensemble",
+  "spaceKey": "~712020508b697573a545d69e6bc4ae7e1a7cf7",
+  "spaceName": "DABOUINEAU Noé",
+  "lastModified": "2026-10-12T07:26:47.000Z",
+  "excerpt": "Saluez vos collègues",
+  "url": "/spaces/~712020508b697573a545d69e6bc4ae7e1a7cf7/overview"
+ },
+ {
+  "id": "153190402",
+  "type": "page",
+  "title": "Fiche client - Neptune",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-10-12T07:36:03.000Z",
+  "excerpt": "Fiche client",
+  "url": "/spaces/Kirving/pages/153190402"
+ },
+ {
+  "id": "153059333",
+  "type": "page",
+  "title": "Mise en place OpenVPN GUI avec Neptune",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-10-12T07:41:30.000Z",
+  "excerpt": "OpenVPN GUI",
+  "url": "/spaces/Kirving/pages/153059333"
+ },
+ {
+  "id": "152698899",
+  "type": "page",
+  "title": "2026.10.12 - Point hebdo KAD4ALL",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-10-12T08:18:08.000Z",
+  "excerpt": "Réunion de suivi hebdomadaire",
+  "url": "/spaces/Kirving/pages/152698899"
+ },
+ {
+  "id": "153223368",
+  "type": "page",
+  "title": "Vue d'ensemble",
+  "spaceKey": "~71202058d105ec17b04c9aacc5de76591bd278",
+  "spaceName": "Christelle FAURE",
+  "lastModified": "2026-10-12T12:10:03.000Z",
+  "excerpt": "Saluez vos collègues",
+  "url": "/spaces/~71202058d105ec17b04c9aacc5de76591bd278/overview"
+ },
+ {
+  "id": "154664961",
+  "type": "page",
+  "title": "2026-10-16 - Formation Trello",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-10-16T13:27:24.000Z",
+  "excerpt": "Apprendre à utiliser Trello",
+  "url": "/spaces/Kirving/pages/154664961"
+ },
+ {
+  "id": "155910145",
+  "type": "folder",
+  "title": "Crs",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-10-15T08:31:20.000Z",
+  "excerpt": "",
+  "url": "/spaces/Kirving/folder/155910145"
+ },
+ {
+  "id": "155975681",
+  "type": "page",
+  "title": "2026.10.14 - Point hebdo Migration",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-10-15T08:45:08.000Z",
+  "excerpt": "Rappel des interventions de la semaine",
+  "url": "/spaces/Kirving/pages/155975681"
+ },
+ {
+  "id": "156172289",
+  "type": "page",
+  "title": "2026.10.08 - Point hebdo Migration",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-10-15T08:51:00.000Z",
+  "excerpt": "Synthèse de nos échanges",
+  "url": "/spaces/Kirving/pages/156172289"
+ },
+ {
+  "id": "155844610",
+  "type": "page",
+  "title": "2026.10.01 - Point hebdo Migration",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-10-15T08:53:14.000Z",
+  "excerpt": "Synthèse de nos échanges",
+  "url": "/spaces/Kirving/pages/155844610"
+ },
+ {
+  "id": "158466049",
+  "type": "live_doc",
+  "title": "CR Point IA 19/10",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-10-19T07:34:47.000Z",
+  "excerpt": "RAG : projet full en local",
+  "url": "/spaces/Kirving/pages/158466049"
+ },
+ {
+  "id": "158498863",
+  "type": "page",
+  "title": "2026.10.19 - Point hebdo KAD4ALL",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-10-22T07:38:30.000Z",
+  "excerpt": "Réunion de suivi hebdomadaire",
+  "url": "/spaces/Kirving/pages/158498863"
+ },
+ {
+  "id": "158990337",
+  "type": "page",
+  "title": "Mise en place d'un thésaurus via le script \"createDBModel.au\"",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-10-20T09:48:33.000Z",
+  "excerpt": "Extraire le DBModel",
+  "url": "/spaces/Kirving/pages/158990337"
+ },
+ {
+  "id": "159416321",
+  "type": "page",
+  "title": "Tickets VCA Gaëtan 240201 : Material Grid - composants de définition",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-11-04T13:25:34.000Z",
+  "excerpt": "Onglet Liste des matières",
+  "url": "/spaces/Kirving/pages/159416321"
+ },
+ {
+  "id": "159809537",
+  "type": "folder",
+  "title": "Orion - Sprint 3",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-10-20T09:42:38.000Z",
+  "excerpt": "",
+  "url": "/spaces/Kirving/folder/159809537"
+ },
+ {
+  "id": "159514631",
+  "type": "page",
+  "title": "Ticket #240207 - Thésaurus de clasification de la classe VC_Material",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-10-20T09:51:10.000Z",
+  "excerpt": "VC4_type_matière",
+  "url": "/spaces/Kirving/pages/159514631"
+ },
+ {
+  "id": "159678492",
+  "type": "page",
+  "title": "Ticket #240911 -  Popup à l'ajout d'une matière dans la material grid",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-10-23T13:35:58.000Z",
+  "excerpt": "materialGrid des CFAB",
+  "url": "/spaces/Kirving/pages/159678492"
+ },
+ {
+  "id": "161087493",
+  "type": "page",
+  "title": "Compte Rendu Réunion Kirving Neptune",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-10-23T13:34:25.000Z",
+  "excerpt": "Réunion technique 21/10/2026",
+  "url": "/spaces/Kirving/pages/161087493"
+ },
+ {
+  "id": "162627585",
+  "type": "page",
+  "title": "2026.10.22 - Point hebdo migration",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-10-22T14:22:14.000Z",
+  "excerpt": "Avancement du projet",
+  "url": "/spaces/Kirving/pages/162627585"
+ },
+ {
+  "id": "162234393",
+  "type": "folder",
+  "title": "Crouzet-TMA - COPILs",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-10-22T14:24:55.000Z",
+  "excerpt": "",
+  "url": "/spaces/Kirving/folder/162234393"
+ },
+ {
+  "id": "162856961",
+  "type": "page",
+  "title": "Tickets VCA Gaëtan 240204 : Material Grid - Produit finis",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-12-16T10:17:25.000Z",
+  "excerpt": "Onglet Liste des matières",
+  "url": "/spaces/Kirving/pages/162856961"
+ },
+ {
+  "id": "163512323",
+  "type": "page",
+  "title": "Site web - refonte articles",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-10-28T14:50:29.000Z",
+  "excerpt": "Profils auteurs Kirving",
+  "url": "/spaces/Kirving/pages/163512323"
+ },
+ {
+  "id": "163971073",
+  "type": "page",
+  "title": "Ticket #240202 - Cohérence des matières entre CDEF et CDEF",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-10-23T13:31:15.000Z",
+  "excerpt": "VC4_matGrid",
+  "url": "/spaces/Kirving/pages/163971073"
+ },
+ {
+  "id": "163446803",
+  "type": "page",
+  "title": "Ticket #240910 : Modification de la classe Produit Fini",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-10-23T14:47:01.000Z",
+  "excerpt": "Attributs mandatory",
+  "url": "/spaces/Kirving/pages/163446803"
+ },
+ {
+  "id": "164855813",
+  "type": "page",
+  "title": "2026.10.26 - Point hebdo KAD4ALL",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-10-26T10:41:11.000Z",
+  "excerpt": "Réunion de suivi hebdomadaire",
+  "url": "/spaces/Kirving/pages/164855813"
+ },
+ {
+  "id": "164626461",
+  "type": "folder",
+  "title": "Roadmap KAD4ALL",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-10-26T09:47:46.000Z",
+  "excerpt": "",
+  "url": "/spaces/Kirving/folder/164626461"
+ },
+ {
+  "id": "165412872",
+  "type": "page",
+  "title": "Roadmap générale",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-10-26T10:17:09.000Z",
+  "excerpt": "Liasse PDF en cours de finalisation",
+  "url": "/spaces/Kirving/pages/165412872"
+ },
+ {
+  "id": "166494224",
+  "type": "live_doc",
+  "title": "Ticket #240216 : CDEF - Nombre de niveaux de liens eBOM entre CDEFs",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-10-27T13:36:03.000Z",
+  "excerpt": "befCrLkSYSeBOM.au",
+  "url": "/spaces/Kirving/pages/166494224"
+ },
+ {
+  "id": "167673859",
+  "type": "folder",
+  "title": "Salons",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-10-28T13:44:56.000Z",
+  "excerpt": "",
+  "url": "/spaces/Kirving/folder/167673859"
+ },
+ {
+  "id": "167870469",
+  "type": "folder",
+  "title": "Charte graphique",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-10-28T13:46:48.000Z",
+  "excerpt": "",
+  "url": "/spaces/Kirving/folder/167870469"
+ },
+ {
+  "id": "168099841",
+  "type": "folder",
+  "title": "Positionnement & Stratégie",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-10-28T13:48:01.000Z",
+  "excerpt": "",
+  "url": "/spaces/Kirving/folder/168099841"
+ },
+ {
+  "id": "169541634",
+  "type": "page",
+  "title": "Consignes pour s'améliorer",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-10-30T14:10:51.000Z",
+  "excerpt": "Noter le nom/prénom de l'interlocuteur",
+  "url": "/spaces/Kirving/pages/169541634"
+ },
+ {
+  "id": "170328065",
+  "type": "live_doc",
+  "title": "CR Point IA 02/11",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-11-02T08:39:32.000Z",
+  "excerpt": "PLM Prime : interrogation base de données",
+  "url": "/spaces/Kirving/pages/170328065"
+ },
+ {
+  "id": "170622977",
+  "type": "page",
+  "title": "2026.11.02 - Point hebdo KAD4ALL",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-11-02T09:34:49.000Z",
+  "excerpt": "Réunion de suivi hebdomadaire",
+  "url": "/spaces/Kirving/pages/170622977"
+ },
+ {
+  "id": "170360863",
+  "type": "page",
+  "title": "Tickets VCA Gaëtan 240909 : Composant de fabrication - lien CFAB et fournisseurs",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-11-04T10:01:24.000Z",
+  "excerpt": "Onglet Fournisseurs",
+  "url": "/spaces/Kirving/pages/170360863"
+ },
+ {
+  "id": "171048961",
+  "type": "page",
+  "title": "Tickets VCA Gaëtan 240980 : Alt fab - lien CFAB et fournisseur",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-11-04T10:55:06.000Z",
+  "excerpt": "Onglet Fournisseurs CFAB",
+  "url": "/spaces/Kirving/pages/171048961"
+ },
+ {
+  "id": "171049248",
+  "type": "page",
+  "title": "Tickets VCA Gaëtan 240200 : Changement statut CFAB",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-11-03T10:41:01.000Z",
+  "excerpt": "Statuts fermés",
+  "url": "/spaces/Kirving/pages/171049248"
+ },
+ {
+  "id": "171769858",
+  "type": "live_doc",
+  "title": "Ticket #241046 - CDEF et CFAB - Mise en place du Thesaurus",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-11-03T15:37:34.000Z",
+  "excerpt": "Séparateur du thésaurus",
+  "url": "/spaces/Kirving/pages/171769858"
+ },
+ {
+  "id": "173015042",
+  "type": "live_doc",
+  "title": "Ticket #241039 : Analyse d'impact - Interface documentaire SAP",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-11-13T13:27:55.000Z",
+  "excerpt": "VC4_exportDoc2SAP.au",
+  "url": "/spaces/Kirving/pages/173015042"
+ },
+ {
+  "id": "173539329",
+  "type": "page",
+  "title": "Etude de marché IA",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-11-05T15:28:46.000Z",
+  "excerpt": "Marché français TPE-PME IA",
+  "url": "/spaces/Kirving/pages/173539329"
+ },
+ {
+  "id": "174030849",
+  "type": "page",
+  "title": "VPLM 2026",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-11-05T08:12:31.000Z",
+  "excerpt": "",
+  "url": "/spaces/Kirving/pages/174030849"
+ },
+ {
+  "id": "174522371",
+  "type": "live_doc",
+  "title": "Ticket #241054/#241055/#241502/#241505 : CDEF et CFAB - Classification",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-11-05T13:27:14.000Z",
+  "excerpt": "Champs libres, désignations",
+  "url": "/spaces/Kirving/pages/174522371"
+ },
+ {
+  "id": "174325772",
+  "type": "folder",
+  "title": "Migration V2025",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-11-05T14:09:43.000Z",
+  "excerpt": "",
+  "url": "/spaces/Kirving/folder/174325772"
+ },
+ {
+  "id": "174260238",
+  "type": "live_doc",
+  "title": "Analyse tickets QUAL",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-12-03T16:58:07.000Z",
+  "excerpt": "Inventaire des correctifs QUAL V2025",
+  "url": "/spaces/Kirving/pages/174260238"
+ },
+ {
+  "id": "175177729",
+  "type": "folder",
+  "title": "Claude",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-11-06T10:03:42.000Z",
+  "excerpt": "",
+  "url": "/spaces/Kirving/folder/175177729"
+ },
+ {
+  "id": "175210497",
+  "type": "page",
+  "title": "Partenariat Kirving -Claude",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-11-06T10:04:23.000Z",
+  "excerpt": "",
+  "url": "/spaces/Kirving/pages/175210497"
+ },
+ {
+  "id": "176881665",
+  "type": "page",
+  "title": "Problème d'extension AUPL sur VSCode",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-11-13T15:53:51.000Z",
+  "excerpt": "deployAuplExtension",
+  "url": "/spaces/Kirving/pages/176881665"
+ },
+ {
+  "id": "177930242",
+  "type": "page",
+  "title": "2026.11.16 - Point hebdo KAD4ALL",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-11-23T09:02:24.000Z",
+  "excerpt": "Réunion de suivi hebdomadaire",
+  "url": "/spaces/Kirving/pages/177930242"
+ },
+ {
+  "id": "180912129",
+  "type": "folder",
+  "title": "Évènements",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-11-20T12:45:04.000Z",
+  "excerpt": "",
+  "url": "/spaces/Kirving/folder/180912129"
+ },
+ {
+  "id": "180977665",
+  "type": "folder",
+  "title": "KCafé",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-11-20T12:45:16.000Z",
+  "excerpt": "",
+  "url": "/spaces/Kirving/folder/180977665"
+ },
+ {
+  "id": "181010433",
+  "type": "page",
+  "title": "KCafé n°1 - 24/01/2025",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-11-20T12:49:14.000Z",
+  "excerpt": "Animateur : Loïc. Reprise des données SolidWorks, Audros daemon, API Visiativ PLM",
+  "url": "/spaces/Kirving/pages/181010433"
+ },
+ {
+  "id": "180879362",
+  "type": "page",
+  "title": "KCafé n°2 - 06/02/2025",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-11-20T12:49:24.000Z",
+  "excerpt": "Animateur : Hervé. Flowboard, eBOM / mBOM",
+  "url": "/spaces/Kirving/pages/180879362"
+ },
+ {
+  "id": "181043201",
+  "type": "page",
+  "title": "KCafé n°3 - 21/02/2025",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-11-20T12:49:36.000Z",
+  "excerpt": "Animateur : Haitam. eBOM électrique, Docstar",
+  "url": "/spaces/Kirving/pages/181043201"
+ },
+ {
+  "id": "180846595",
+  "type": "page",
+  "title": "KCafé n°4 - 07/03/2025",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-11-20T12:49:46.000Z",
+  "excerpt": "Animateur : Brahim. Documents Google, Angular",
+  "url": "/spaces/Kirving/pages/180846595"
+ },
+ {
+  "id": "180846616",
+  "type": "page",
+  "title": "KCafé n°5 - 04/04/2025",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-11-20T12:49:55.000Z",
+  "excerpt": "Animateur : Anderson. RegEx",
+  "url": "/spaces/Kirving/pages/180846616"
+ },
+ {
+  "id": "180879383",
+  "type": "page",
+  "title": "KCafé n°6 - 14/05/2025",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-11-20T12:50:03.000Z",
+  "excerpt": "Animateur : Laurent. Architecture Visiativ PLM, certificats",
+  "url": "/spaces/Kirving/pages/180879383"
+ },
+ {
+  "id": "181075970",
+  "type": "page",
+  "title": "KCafé n°7 - 30/10/2025",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-11-20T12:50:21.000Z",
+  "excerpt": "Animateur : Gaëtan. Module de signature",
+  "url": "/spaces/Kirving/pages/181075970"
+ },
+ {
+  "id": "181108737",
+  "type": "page",
+  "title": "KCafé n°11 - 20/11/2026",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-11-20T15:23:28.000Z",
+  "excerpt": "Loïc Meyer & Noé Dabouineau, approche GED",
+  "url": "/spaces/Kirving/pages/181108737"
+ },
+ {
+  "id": "180912132",
+  "type": "page",
+  "title": "[KB - Audros/VPLM] Approbateur absent du circuit de signature malgré le rôle attribué (Mercury - 00233442)",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-11-20T15:23:46.000Z",
+  "excerpt": "Client Mercury, Audros 8.7.2",
+  "url": "/spaces/Kirving/pages/180912132"
+ },
+ {
+  "id": "180944899",
+  "type": "page",
+  "title": "[KB - Audros/VPLM] ModelShape ne se lance plus depuis le portail – création d'utilisateurs impossible (CORUM 1955 SA - 00233415)",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-11-20T15:25:06.000Z",
+  "excerpt": "Client CORUM 1955 SA, Audros 8.0",
+  "url": "/spaces/Kirving/pages/180944899"
+ },
+ {
+  "id": "180879404",
+  "type": "page",
+  "title": "[KB - Audros/VPLM] Fonction « Attachement par classe » supprimée en VPLM 2025 – alternatives de recherche multi-références (APCO - 00237829)",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-11-20T15:25:10.000Z",
+  "excerpt": "Client APCO, VPLM 2025 1.1",
+  "url": "/spaces/Kirving/pages/180879404"
+ },
+ {
+  "id": "180879421",
+  "type": "page",
+  "title": "[KB - Audros/VPLM] Mise en page des listes de pièces perdue – macros VBA Docstar non exécutées côté serveur (APCO - 00237751)",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-11-20T15:25:14.000Z",
+  "excerpt": "Client APCO, VPLM 2025 1.1",
+  "url": "/spaces/Kirving/pages/180879421"
+ },
+ {
+  "id": "181108762",
+  "type": "page",
+  "title": "[KB - Audros/VPLM] Options de tri avancé non conservées entre sessions (APCO - 00237769)",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-11-20T15:25:18.000Z",
+  "excerpt": "Client APCO, VPLM 2025 1.1",
+  "url": "/spaces/Kirving/pages/181108762"
+ },
+ {
+  "id": "180977671",
+  "type": "page",
+  "title": "[KB - Audros/VPLM] Vulnérabilité activemq-all.jar – vérifier la version et mise à jour via patchs (APCO - 00239871)",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-11-20T15:25:36.000Z",
+  "excerpt": "Client APCO, N3 sécurité",
+  "url": "/spaces/Kirving/pages/180977671"
+ },
+ {
+  "id": "181043222",
+  "type": "page",
+  "title": "[KB - Audros/VPLM] Erreurs de connexion en boucle bloquant les AUPL pour tout le parc – registerLogIN_Wrong / Client not ready for session (APCO - 00239106)",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-11-20T15:25:53.000Z",
+  "excerpt": "Client APCO, WildFly",
+  "url": "/spaces/Kirving/pages/181043222"
+ },
+ {
+  "id": "180944918",
+  "type": "page",
+  "title": "[KB - Audros/VPLM] Erreurs de chargement / téléchargement de fichiers liées à la réplication multi-sites (DEC Group - 00233285 / 00233287 / 00233673)",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-11-20T15:26:16.000Z",
+  "excerpt": "Client DEC Group, N3",
+  "url": "/spaces/Kirving/pages/180944918"
+ },
+ {
+  "id": "181469186",
+  "type": "page",
+  "title": "2026.11.23 - Point hebdo KAD4ALL",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-11-23T09:21:16.000Z",
+  "excerpt": "Réunion de suivi hebdomadaire",
+  "url": "/spaces/Kirving/pages/181469186"
+ },
+ {
+  "id": "182222849",
+  "type": "page",
+  "title": "2026 - SEPEM",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-12-07T12:41:35.000Z",
+  "excerpt": "2026.11.24 salon",
+  "url": "/spaces/Kirving/pages/182222849"
+ },
+ {
+  "id": "183074817",
+  "type": "page",
+  "title": "[KB - Audros/VPLM] Lenteur d'ouverture des PDF avec Adobe – processus WinSCP bloqué après lancement depuis VPLM (APCO - 00237196)",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-11-25T08:05:21.000Z",
+  "excerpt": "Client APCO, VISIATIV-6",
+  "url": "/spaces/Kirving/pages/183074817"
+ },
+ {
+  "id": "184352770",
+  "type": "live_doc",
+  "title": "Analyse tickets QUAL : plan d'action priorisé (à titre informatif)",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-12-07T08:07:39.000Z",
+  "excerpt": "Préparer la migration V2025",
+  "url": "/spaces/Kirving/pages/184352770"
+ },
+ {
+  "id": "184680487",
+  "type": "live_doc",
+  "title": "CR Point IA 30/11",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-11-30T08:15:30.000Z",
+  "excerpt": "PLM Prime, Genesis",
+  "url": "/spaces/Kirving/pages/184680487"
+ },
+ {
+  "id": "184680505",
+  "type": "page",
+  "title": "2026.11.30 - Point hebdo KAD4ALL",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-11-30T13:21:40.000Z",
+  "excerpt": "Réunion de suivi hebdomadaire",
+  "url": "/spaces/Kirving/pages/184680505"
+ },
+ {
+  "id": "186613761",
+  "type": "page",
+  "title": "Filigrane PDF — documentation d'implémentation",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-12-10T10:15:51.000Z",
+  "excerpt": "KAD4ALL WEB, filigrane PDF",
+  "url": "/spaces/Kirving/pages/186613761"
+ },
+ {
+  "id": "186974230",
+  "type": "live_doc",
+  "title": "Déploiement PREPROD V2025",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-12-07T10:27:12.000Z",
+  "excerpt": "Importer les ACL createDBModel",
+  "url": "/spaces/Kirving/pages/186974230"
+ },
+ {
+  "id": "188448774",
+  "type": "live_doc",
+  "title": "Migration V2025 : plan d'action unifié",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-12-03T18:30:48.000Z",
+  "excerpt": "QUAL en V2025",
+  "url": "/spaces/Kirving/pages/188448774"
+ },
+ {
+  "id": "189661205",
+  "type": "page",
+  "title": "2026.12.07 - Point hebdo KAD4ALL",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-12-07T09:29:45.000Z",
+  "excerpt": "Réunion de suivi hebdomadaire",
+  "url": "/spaces/Kirving/pages/189661205"
+ },
+ {
+  "id": "189956106",
+  "type": "live_doc",
+  "title": "Déploiement PROD v2025",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-12-16T15:55:37.000Z",
+  "excerpt": "Action Kirving : importer les ACL",
+  "url": "/spaces/Kirving/pages/189956106"
+ },
+ {
+  "id": "189988870",
+  "type": "page",
+  "title": "Configuration du filigrane par l'administrateur",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-12-08T10:39:54.000Z",
+  "excerpt": "KAD4ALL Backend/features.json",
+  "url": "/spaces/Kirving/pages/189988870"
+ },
+ {
+  "id": "189726743",
+  "type": "folder",
+  "title": "2026 - Mountain Planet",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-12-07T12:41:26.000Z",
+  "excerpt": "",
+  "url": "/spaces/Kirving/folder/189726743"
+ },
+ {
+  "id": "189890583",
+  "type": "page",
+  "title": "2026 - Décidia",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-12-07T12:41:52.000Z",
+  "excerpt": "",
+  "url": "/spaces/Kirving/pages/189890583"
+ },
+ {
+  "id": "192905218",
+  "type": "live_doc",
+  "title": "Ticket #243777 : Saturation SAP - envoi massif de documents par l'interface documentaire",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-12-11T13:21:29.000Z",
+  "excerpt": "AUPL interface documentaire SAP",
+  "url": "/spaces/Kirving/pages/192905218"
+ },
+ {
+  "id": "193888257",
+  "type": "page",
+  "title": "2026.12.14 - Point hebdo KAD4",
+  "spaceKey": "Kirving",
+  "spaceName": "Kirving",
+  "lastModified": "2026-12-14T09:28:18.000Z",
+  "excerpt": "Réunion de suivi hebdomadaire",
+  "url": "/spaces/Kirving/pages/193888257"
+ }
+]

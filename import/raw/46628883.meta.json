@@ -1,0 +1,45 @@
+{
+ "id": "46628883",
+ "type": "page",
+ "title": "Documentations techniques .NET",
+ "spaceId": "458757",
+ "created": "2026-04-13T08:49:51.522Z",
+ "updated": "2026-05-07T09:36:16.165Z",
+ "version": 9,
+ "author": "Robin Moineau",
+ "authorId": "712020:34b050b3-e563-4bc3-a507-30062c2863d7",
+ "contentState": null,
+ "titleEmoji": null,
+ "ancestors": [
+  {
+   "id": "458918",
+   "type": "page",
+   "title": "Kirving"
+  },
+  {
+   "id": "557219",
+   "type": "folder",
+   "title": "3. Dév. Applications"
+  },
+  {
+   "id": "24674365",
+   "type": "folder",
+   "title": "Projets Apps"
+  },
+  {
+   "id": "11436077",
+   "type": "folder",
+   "title": "KAD4ALL"
+  },
+  {
+   "id": "38273039",
+   "type": "folder",
+   "title": "Documentations"
+  },
+  {
+   "id": "143327261",
+   "type": "folder",
+   "title": "ADMIN"
+  }
+ ]
+}

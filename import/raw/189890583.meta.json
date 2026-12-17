@@ -1,0 +1,30 @@
+{
+ "id": "189890583",
+ "type": "page",
+ "title": "2026 - Décidia",
+ "spaceId": "458757",
+ "created": "2026-12-07T12:41:42.654Z",
+ "updated": "2026-12-07T12:41:52.030Z",
+ "version": 1,
+ "author": "Robin Moineau",
+ "authorId": "712020:3566431a-a0ce-4981-9439-6e6f1faa21e1",
+ "contentState": null,
+ "titleEmoji": null,
+ "ancestors": [
+  {
+   "id": "458918",
+   "type": "page",
+   "title": "Kirving"
+  },
+  {
+   "id": "28082178",
+   "type": "folder",
+   "title": "9. Dvp commercial"
+  },
+  {
+   "id": "167673859",
+   "type": "folder",
+   "title": "Salons"
+  }
+ ]
+}

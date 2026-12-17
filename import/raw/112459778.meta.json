@@ -1,0 +1,40 @@
+{
+  "id": "112459778",
+  "type": "page",
+  "title": "2026.08.03 - Point hebdo KAD4ALL",
+  "spaceId": "458757",
+  "created": "2026-08-03T08:06:12.501Z",
+  "updated": "2026-08-03T08:17:24.762Z",
+  "version": 1,
+  "author": "Robin Moineau",
+  "authorId": "712020:3566431a-a0ce-4981-9439-6e6f1faa21e1",
+  "contentState": "Prêt à être revu",
+  "titleEmoji": null,
+  "ancestors": [
+    {
+      "id": "458918",
+      "type": "page",
+      "title": "Kirving"
+    },
+    {
+      "id": "557219",
+      "type": "folder",
+      "title": "3. Dév. Applications"
+    },
+    {
+      "id": "24674365",
+      "type": "folder",
+      "title": "Projets Apps"
+    },
+    {
+      "id": "11436077",
+      "type": "folder",
+      "title": "KAD4ALL"
+    },
+    {
+      "id": "23429124",
+      "type": "folder",
+      "title": "CRs KAD4ALL"
+    }
+  ]
+}

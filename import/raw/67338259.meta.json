@@ -1,0 +1,50 @@
+{
+ "id": "67338259",
+ "type": "page",
+ "title": "AUPL's",
+ "spaceId": "458757",
+ "created": "2026-05-18T12:02:36.979Z",
+ "updated": "2026-05-18T12:55:18.681Z",
+ "version": 1,
+ "author": "Anderson VIEIRA",
+ "authorId": "712020:fe09e898-9896-4391-ae7b-49163c187e86",
+ "contentState": null,
+ "titleEmoji": null,
+ "ancestors": [
+  {
+   "id": "458918",
+   "type": "page",
+   "title": "Kirving"
+  },
+  {
+   "id": "458963",
+   "type": "folder",
+   "title": "5. Référentiels client"
+  },
+  {
+   "id": "11403347",
+   "type": "folder",
+   "title": "EVERAXIS"
+  },
+  {
+   "id": "60751875",
+   "type": "folder",
+   "title": "Projets EVERAXIS"
+  },
+  {
+   "id": "60522501",
+   "type": "folder",
+   "title": "Audros INDE"
+  },
+  {
+   "id": "60063760",
+   "type": "folder",
+   "title": "2. Conception"
+  },
+  {
+   "id": "60096531",
+   "type": "folder",
+   "title": "4.Livrables"
+  }
+ ]
+}

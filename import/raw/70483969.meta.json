@@ -1,0 +1,40 @@
+{
+ "id": "70483969",
+ "type": "page",
+ "title": "2026.05.21 - Point Evol Demo KAD4ALL",
+ "spaceId": "458757",
+ "created": "2026-05-21T13:55:38.141Z",
+ "updated": "2026-08-17T08:15:28.875Z",
+ "version": 6,
+ "author": "Robin Moineau",
+ "authorId": "712020:e51fb1ca-01c1-47b2-95ff-bf2444867fa6",
+ "contentState": null,
+ "titleEmoji": null,
+ "ancestors": [
+  {
+   "id": "458918",
+   "type": "page",
+   "title": "Kirving"
+  },
+  {
+   "id": "557219",
+   "type": "folder",
+   "title": "3. Dév. Applications"
+  },
+  {
+   "id": "24674365",
+   "type": "folder",
+   "title": "Projets Apps"
+  },
+  {
+   "id": "11436077",
+   "type": "folder",
+   "title": "KAD4ALL"
+  },
+  {
+   "id": "23429124",
+   "type": "folder",
+   "title": "CRs KAD4ALL"
+  }
+ ]
+}

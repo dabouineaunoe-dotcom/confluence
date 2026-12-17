@@ -1,0 +1,40 @@
+{
+ "id": "131596294",
+ "type": "page",
+ "title": "#236049 : Ajout fabricant à CAO Neutre",
+ "spaceId": "458757",
+ "created": "2026-09-09T07:59:01.913Z",
+ "updated": "2026-09-09T08:28:48.889Z",
+ "version": 1,
+ "author": "Mehdi Chedad",
+ "authorId": "712020:61efd9ca-775a-46a1-9a81-985d1fbccf0a",
+ "contentState": null,
+ "titleEmoji": null,
+ "ancestors": [
+  {
+   "id": "458918",
+   "type": "page",
+   "title": "Kirving"
+  },
+  {
+   "id": "458963",
+   "type": "folder",
+   "title": "5. Référentiels client"
+  },
+  {
+   "id": "12058722",
+   "type": "folder",
+   "title": "VCA"
+  },
+  {
+   "id": "101482498",
+   "type": "folder",
+   "title": "Projet Orion"
+  },
+  {
+   "id": "130220033",
+   "type": "folder",
+   "title": "POC Haute Joaillerie"
+  }
+ ]
+}

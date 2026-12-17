@@ -1,0 +1,25 @@
+{
+ "id": "21921794",
+ "type": "page",
+ "title": "2026-01 - Gestion de projet agile",
+ "spaceId": "458757",
+ "created": "2026-03-06T14:59:37.056Z",
+ "updated": "2026-03-16T13:35:23.332Z",
+ "version": 6,
+ "author": "Robin Moineau",
+ "authorId": "712020:3566431a-a0ce-4981-9439-6e6f1faa21e1",
+ "contentState": "Vérifiée",
+ "titleEmoji": null,
+ "ancestors": [
+  {
+   "id": "458918",
+   "type": "page",
+   "title": "Kirving"
+  },
+  {
+   "id": "11534365",
+   "type": "folder",
+   "title": "8. Formations"
+  }
+ ]
+}

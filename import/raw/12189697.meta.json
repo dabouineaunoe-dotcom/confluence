@@ -1,0 +1,30 @@
+{
+ "id": "12189697",
+ "type": "page",
+ "title": "CADI process error - Rangement de fichier STEP à partir de SolidWorks",
+ "spaceId": "458757",
+ "created": "2026-02-16T15:20:24.034Z",
+ "updated": "2026-02-16T15:21:59.857Z",
+ "version": 1,
+ "author": "Robin Moineau",
+ "authorId": "712020:3566431a-a0ce-4981-9439-6e6f1faa21e1",
+ "contentState": "Prêt à être revu",
+ "titleEmoji": null,
+ "ancestors": [
+  {
+   "id": "458918",
+   "type": "page",
+   "title": "Kirving"
+  },
+  {
+   "id": "164142",
+   "type": "folder",
+   "title": "7. Base de connaissance"
+  },
+  {
+   "id": "12025857",
+   "type": "folder",
+   "title": "CADI"
+  }
+ ]
+}

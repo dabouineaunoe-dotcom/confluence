@@ -1,0 +1,30 @@
+{
+ "id": "124649499",
+ "type": "page",
+ "title": "Taille autorisée des attachements sur le desktop",
+ "spaceId": "458757",
+ "created": "2026-08-28T09:29:30.305Z",
+ "updated": "2026-09-02T07:47:42.990Z",
+ "version": 2,
+ "author": "Ahmed Oreiqat",
+ "authorId": "712020:47ac4930-bd73-47d5-b809-1a8a7238fdc4",
+ "contentState": null,
+ "titleEmoji": null,
+ "ancestors": [
+  {
+   "id": "458918",
+   "type": "page",
+   "title": "Kirving"
+  },
+  {
+   "id": "622596",
+   "type": "folder",
+   "title": "2. Visiativ PLM"
+  },
+  {
+   "id": "21889044",
+   "type": "folder",
+   "title": "KBs VPLM"
+  }
+ ]
+}

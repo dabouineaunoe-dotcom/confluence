@@ -1,0 +1,35 @@
+{
+ "id": "64520196",
+ "type": "page",
+ "title": "2026.05.06 - CR Crouzet Apps Intranet",
+ "spaceId": "458757",
+ "created": "2026-05-12T08:45:00.893Z",
+ "updated": "2026-05-12T09:04:44.612Z",
+ "version": 3,
+ "author": "Robin Moineau",
+ "authorId": "712020:3566431a-a0ce-4981-9439-6e6f1faa21e1",
+ "contentState": "Prêt à être revu",
+ "titleEmoji": null,
+ "ancestors": [
+  {
+   "id": "458918",
+   "type": "page",
+   "title": "Kirving"
+  },
+  {
+   "id": "458963",
+   "type": "folder",
+   "title": "5. Référentiels client"
+  },
+  {
+   "id": "11534367",
+   "type": "folder",
+   "title": "CROUZET"
+  },
+  {
+   "id": "64258049",
+   "type": "folder",
+   "title": "Projet - Apps Intranet"
+  }
+ ]
+}

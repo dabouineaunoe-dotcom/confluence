@@ -1,0 +1,25 @@
+{
+ "id": "173539329",
+ "type": "page",
+ "title": "Etude de marché IA",
+ "spaceId": "458757",
+ "created": "2026-11-04T15:01:26.748Z",
+ "updated": "2026-11-05T15:28:46.166Z",
+ "version": 5,
+ "author": "Noé Dabouineau",
+ "authorId": "712020:3566431a-a0ce-4981-9439-6e6f1faa21e1",
+ "contentState": "Prêt à être revu",
+ "titleEmoji": null,
+ "ancestors": [
+  {
+   "id": "458918",
+   "type": "page",
+   "title": "Kirving"
+  },
+  {
+   "id": "65704",
+   "type": "folder",
+   "title": "4. IA"
+  }
+ ]
+}

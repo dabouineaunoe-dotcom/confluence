@@ -1,0 +1,30 @@
+{
+ "id": "141131792",
+ "type": "live_doc",
+ "title": "Point Prospect IA 22/09",
+ "spaceId": "458757",
+ "created": "2026-09-22T13:21:11.978Z",
+ "updated": "2026-09-22T15:17:10.976Z",
+ "version": 1,
+ "author": "Mehdi Chedad",
+ "authorId": "712020:61efd9ca-775a-46a1-9a81-985d1fbccf0a",
+ "contentState": null,
+ "titleEmoji": null,
+ "ancestors": [
+  {
+   "id": "458918",
+   "type": "page",
+   "title": "Kirving"
+  },
+  {
+   "id": "65704",
+   "type": "folder",
+   "title": "4. IA"
+  },
+  {
+   "id": "141361157",
+   "type": "folder",
+   "title": "Prospection IA"
+  }
+ ]
+}

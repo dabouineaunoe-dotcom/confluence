@@ -1,0 +1,30 @@
+{
+ "id": "39485476",
+ "type": "page",
+ "title": "Présentation KAD4ALL",
+ "spaceId": "458757",
+ "created": "2026-04-01T11:47:34.733Z",
+ "updated": "2026-04-10T15:22:05.798Z",
+ "version": 5,
+ "author": "Robin Moineau",
+ "authorId": "712020:3566431a-a0ce-4981-9439-6e6f1faa21e1",
+ "contentState": "Brouillon",
+ "titleEmoji": null,
+ "ancestors": [
+  {
+   "id": "458918",
+   "type": "page",
+   "title": "Kirving"
+  },
+  {
+   "id": "28082178",
+   "type": "folder",
+   "title": "9. Dvp commercial"
+  },
+  {
+   "id": "39780372",
+   "type": "folder",
+   "title": "KAD4ALL - Dvp Commercial"
+  }
+ ]
+}

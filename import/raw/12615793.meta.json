@@ -1,0 +1,30 @@
+{
+ "id": "12615793",
+ "type": "page",
+ "title": "Installation serveur Audros",
+ "spaceId": "458757",
+ "created": "2026-02-17T08:12:29.217Z",
+ "updated": "2026-02-17T08:13:14.274Z",
+ "version": 1,
+ "author": "Robin Moineau",
+ "authorId": "712020:3566431a-a0ce-4981-9439-6e6f1faa21e1",
+ "contentState": "Prêt à être revu",
+ "titleEmoji": null,
+ "ancestors": [
+  {
+   "id": "458918",
+   "type": "page",
+   "title": "Kirving"
+  },
+  {
+   "id": "12615681",
+   "type": "folder",
+   "title": "99. Archive"
+  },
+  {
+   "id": "12648651",
+   "type": "folder",
+   "title": "DINST"
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "id": "28246017",
+ "type": "page",
+ "title": "Recensement clusters d'industries",
+ "spaceId": "458757",
+ "created": "2026-03-17T11:53:36.332Z",
+ "updated": "2026-12-09T10:22:26.576Z",
+ "version": 7,
+ "author": "Robin Moineau",
+ "authorId": "712020:3566431a-a0ce-4981-9439-6e6f1faa21e1",
+ "contentState": "En cours",
+ "titleEmoji": null,
+ "ancestors": [
+  {
+   "id": "458918",
+   "type": "page",
+   "title": "Kirving"
+  },
+  {
+   "id": "28082178",
+   "type": "folder",
+   "title": "9. Dvp commercial"
+  },
+  {
+   "id": "39387158",
+   "type": "folder",
+   "title": "Prospection"
+  }
+ ]
+}

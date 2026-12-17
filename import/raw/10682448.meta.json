@@ -1,0 +1,30 @@
+{
+ "id": "10682448",
+ "type": "page",
+ "title": "Changement des ports du module XDB",
+ "spaceId": "458757",
+ "created": "2026-02-16T11:48:17.393Z",
+ "updated": "2026-02-16T11:49:42.336Z",
+ "version": 2,
+ "author": "Robin Moineau",
+ "authorId": "712020:3566431a-a0ce-4981-9439-6e6f1faa21e1",
+ "contentState": "Prêt à être revu",
+ "titleEmoji": null,
+ "ancestors": [
+  {
+   "id": "458918",
+   "type": "page",
+   "title": "Kirving"
+  },
+  {
+   "id": "164142",
+   "type": "folder",
+   "title": "7. Base de connaissance"
+  },
+  {
+   "id": "11730967",
+   "type": "folder",
+   "title": "Oracle"
+  }
+ ]
+}

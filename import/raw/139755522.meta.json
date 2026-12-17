@@ -1,0 +1,31 @@
+{
+  "id": "139755522",
+  "type": "live_doc",
+  "title": "CR Point IA 21/09",
+  "spaceId": "458757",
+  "created": "2026-09-21T07:01:15.807Z",
+  "updated": "2026-10-05T06:46:30.219Z",
+  "version": 1,
+  "author": "Mehdi Chedad",
+  "authorId": "712020:61efd9ca-775a-46a1-9a81-985d1fbccf0a",
+  "contentState": null,
+  "titleEmoji": null,
+  "bodyFormat": "html",
+  "ancestors": [
+    {
+      "id": "458918",
+      "type": "page",
+      "title": "Kirving"
+    },
+    {
+      "id": "65704",
+      "type": "folder",
+      "title": "4. IA"
+    },
+    {
+      "id": "80904198",
+      "type": "folder",
+      "title": "CR IA"
+    }
+  ]
+}

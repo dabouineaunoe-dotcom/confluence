@@ -1,0 +1,40 @@
+{
+  "id": "50364417",
+  "type": "page",
+  "title": "2026.04.17 - Point Evolution KAD4ALL",
+  "spaceId": "458757",
+  "created": "2026-04-17T14:44:50.609Z",
+  "updated": "2026-05-20T07:27:18.749Z",
+  "version": 12,
+  "author": "Bastien Lievre",
+  "authorId": "712020:e51fb1ca-01c1-47b2-95ff-bf2444867fa6",
+  "contentState": "En cours",
+  "titleEmoji": null,
+  "ancestors": [
+    {
+      "id": "458918",
+      "type": "page",
+      "title": "Kirving"
+    },
+    {
+      "id": "557219",
+      "type": "folder",
+      "title": "3. Dév. Applications"
+    },
+    {
+      "id": "24674365",
+      "type": "folder",
+      "title": "Projets Apps"
+    },
+    {
+      "id": "11436077",
+      "type": "folder",
+      "title": "KAD4ALL"
+    },
+    {
+      "id": "23429124",
+      "type": "folder",
+      "title": "CRs KAD4ALL"
+    }
+  ]
+}

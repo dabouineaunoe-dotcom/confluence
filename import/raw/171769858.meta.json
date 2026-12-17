@@ -1,0 +1,41 @@
+{
+  "id": "171769858",
+  "type": "live_doc",
+  "title": "Ticket #241046 - CDEF et CFAB - Mise en place du Thesaurus",
+  "spaceId": "458757",
+  "created": "2026-11-03T15:19:02.827Z",
+  "updated": "2026-12-17T14:20:29.546Z",
+  "version": 1,
+  "author": "Noé Dabouineau",
+  "authorId": "712020:61efd9ca-775a-46a1-9a81-985d1fbccf0a",
+  "contentState": null,
+  "titleEmoji": null,
+  "bodyFormat": "html",
+  "ancestors": [
+    {
+      "id": "458918",
+      "type": "page",
+      "title": "Kirving"
+    },
+    {
+      "id": "458963",
+      "type": "folder",
+      "title": "5. Référentiels client"
+    },
+    {
+      "id": "12058722",
+      "type": "folder",
+      "title": "VCA"
+    },
+    {
+      "id": "101482498",
+      "type": "folder",
+      "title": "Projet Orion"
+    },
+    {
+      "id": "159809537",
+      "type": "folder",
+      "title": "Orion - Sprint 3"
+    }
+  ]
+}

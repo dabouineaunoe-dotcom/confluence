@@ -1,0 +1,30 @@
+{
+ "id": "15204362",
+ "type": "page",
+ "title": "VPLM 2024",
+ "spaceId": "458757",
+ "created": "2026-02-23T13:32:08.504Z",
+ "updated": "2026-02-23T13:39:50.424Z",
+ "version": 1,
+ "author": "Robin Moineau",
+ "authorId": "712020:3566431a-a0ce-4981-9439-6e6f1faa21e1",
+ "contentState": "Vérifiée",
+ "titleEmoji": null,
+ "ancestors": [
+  {
+   "id": "458918",
+   "type": "page",
+   "title": "Kirving"
+  },
+  {
+   "id": "622596",
+   "type": "folder",
+   "title": "2. Visiativ PLM"
+  },
+  {
+   "id": "11534339",
+   "type": "page",
+   "title": "Editions & Versions"
+  }
+ ]
+}

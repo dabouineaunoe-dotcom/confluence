@@ -1,0 +1,25 @@
+{
+ "id": "163512323",
+ "type": "page",
+ "title": "Site web - refonte articles",
+ "spaceId": "458757",
+ "created": "2026-10-23T06:30:52.850Z",
+ "updated": "2026-10-28T14:50:29.193Z",
+ "version": 12,
+ "author": "Robin Moineau",
+ "authorId": "712020:3566431a-a0ce-4981-9439-6e6f1faa21e1",
+ "contentState": "Prêt à être revu",
+ "titleEmoji": null,
+ "ancestors": [
+  {
+   "id": "458918",
+   "type": "page",
+   "title": "Kirving"
+  },
+  {
+   "id": "28082178",
+   "type": "folder",
+   "title": "9. Dvp commercial"
+  }
+ ]
+}

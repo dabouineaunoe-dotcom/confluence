@@ -1,0 +1,41 @@
+{
+  "id": "166494224",
+  "type": "live_doc",
+  "title": "Ticket #240216 : CDEF - Nombre de niveaux de liens eBOM entre CDEFs",
+  "spaceId": "458757",
+  "created": "2026-10-27T10:51:34.678Z",
+  "updated": "2026-12-17T14:20:23.117Z",
+  "version": 1,
+  "author": "Noé Dabouineau",
+  "authorId": "712020:61efd9ca-775a-46a1-9a81-985d1fbccf0a",
+  "contentState": null,
+  "titleEmoji": null,
+  "bodyFormat": "html",
+  "ancestors": [
+    {
+      "id": "458918",
+      "type": "page",
+      "title": "Kirving"
+    },
+    {
+      "id": "458963",
+      "type": "folder",
+      "title": "5. Référentiels client"
+    },
+    {
+      "id": "12058722",
+      "type": "folder",
+      "title": "VCA"
+    },
+    {
+      "id": "101482498",
+      "type": "folder",
+      "title": "Projet Orion"
+    },
+    {
+      "id": "159809537",
+      "type": "folder",
+      "title": "Orion - Sprint 3"
+    }
+  ]
+}

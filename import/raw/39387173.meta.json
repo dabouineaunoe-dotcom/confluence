@@ -1,0 +1,30 @@
+{
+ "id": "39387173",
+ "type": "page",
+ "title": "Charte graphique Kirving",
+ "spaceId": "458757",
+ "created": "2026-04-01T12:03:56.679Z",
+ "updated": "2026-10-28T13:47:40.464Z",
+ "version": 7,
+ "author": "Robin Moineau",
+ "authorId": "712020:3566431a-a0ce-4981-9439-6e6f1faa21e1",
+ "contentState": "Brouillon",
+ "titleEmoji": null,
+ "ancestors": [
+  {
+   "id": "458918",
+   "type": "page",
+   "title": "Kirving"
+  },
+  {
+   "id": "28082178",
+   "type": "folder",
+   "title": "9. Dvp commercial"
+  },
+  {
+   "id": "167870469",
+   "type": "folder",
+   "title": "Charte graphique"
+  }
+ ]
+}

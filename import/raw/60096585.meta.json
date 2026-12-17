@@ -1,0 +1,30 @@
+{
+ "id": "60096585",
+ "type": "page",
+ "title": "Fichet de poste – Alternant Support Commercial & Marketing",
+ "spaceId": "458757",
+ "created": "2026-05-06T07:39:06.073Z",
+ "updated": "2026-05-06T08:01:33.358Z",
+ "version": 1,
+ "author": "Robin Moineau",
+ "authorId": "712020:3566431a-a0ce-4981-9439-6e6f1faa21e1",
+ "contentState": "Brouillon",
+ "titleEmoji": null,
+ "ancestors": [
+  {
+   "id": "458918",
+   "type": "page",
+   "title": "Kirving"
+  },
+  {
+   "id": "28082178",
+   "type": "folder",
+   "title": "9. Dvp commercial"
+  },
+  {
+   "id": "39387158",
+   "type": "folder",
+   "title": "Prospection"
+  }
+ ]
+}

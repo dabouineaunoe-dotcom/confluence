@@ -1,0 +1,30 @@
+{
+ "id": "11730998",
+ "type": "page",
+ "title": "Dézipper un fichier JAR",
+ "spaceId": "458757",
+ "created": "2026-02-16T11:59:10.532Z",
+ "updated": "2026-02-16T11:59:57.998Z",
+ "version": 1,
+ "author": "Robin Moineau",
+ "authorId": "712020:3566431a-a0ce-4981-9439-6e6f1faa21e1",
+ "contentState": "Prêt à être revu",
+ "titleEmoji": null,
+ "ancestors": [
+  {
+   "id": "458918",
+   "type": "page",
+   "title": "Kirving"
+  },
+  {
+   "id": "164142",
+   "type": "folder",
+   "title": "7. Base de connaissance"
+  },
+  {
+   "id": "10682470",
+   "type": "folder",
+   "title": "Java"
+  }
+ ]
+}

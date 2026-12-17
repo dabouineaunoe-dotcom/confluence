@@ -1,0 +1,30 @@
+{
+ "id": "29786176",
+ "type": "page",
+ "title": "Avis Google",
+ "spaceId": "458757",
+ "created": "2026-03-19T14:42:17.648Z",
+ "updated": "2026-03-19T15:10:05.592Z",
+ "version": 1,
+ "author": "Robin Moineau",
+ "authorId": "712020:3566431a-a0ce-4981-9439-6e6f1faa21e1",
+ "contentState": "En cours",
+ "titleEmoji": null,
+ "ancestors": [
+  {
+   "id": "458918",
+   "type": "page",
+   "title": "Kirving"
+  },
+  {
+   "id": "28082178",
+   "type": "folder",
+   "title": "9. Dvp commercial"
+  },
+  {
+   "id": "39583763",
+   "type": "folder",
+   "title": "Référencement & Site web"
+  }
+ ]
+}

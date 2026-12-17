@@ -1,0 +1,35 @@
+{
+ "id": "83263490",
+ "type": "page",
+ "title": "Documentations Utilisateurs",
+ "spaceId": "458757",
+ "created": "2026-06-11T07:59:15.682Z",
+ "updated": "2026-06-15T07:51:14.979Z",
+ "version": 6,
+ "author": "Bastien Lievre",
+ "authorId": "712020:5c97aad1-dbd0-437b-b3ce-e81af5bc4139",
+ "contentState": null,
+ "titleEmoji": null,
+ "ancestors": [
+  {
+   "id": "458918",
+   "type": "page",
+   "title": "Kirving"
+  },
+  {
+   "id": "557219",
+   "type": "folder",
+   "title": "3. Dév. Applications"
+  },
+  {
+   "id": "24674365",
+   "type": "folder",
+   "title": "Projets Apps"
+  },
+  {
+   "id": "24772668",
+   "type": "folder",
+   "title": "OGP"
+  }
+ ]
+}

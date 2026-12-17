@@ -1,0 +1,30 @@
+{
+ "id": "150536194",
+ "type": "page",
+ "title": "Problème de connexions sur le Desktop en V2025",
+ "spaceId": "458757",
+ "created": "2026-10-07T08:22:16.588Z",
+ "updated": "2026-10-08T08:53:53.450Z",
+ "version": 2,
+ "author": "Mehdi Chedad",
+ "authorId": "712020:61efd9ca-775a-46a1-9a81-985d1fbccf0a",
+ "contentState": null,
+ "titleEmoji": null,
+ "ancestors": [
+  {
+   "id": "458918",
+   "type": "page",
+   "title": "Kirving"
+  },
+  {
+   "id": "622596",
+   "type": "folder",
+   "title": "2. Visiativ PLM"
+  },
+  {
+   "id": "21889044",
+   "type": "folder",
+   "title": "KBs VPLM"
+  }
+ ]
+}

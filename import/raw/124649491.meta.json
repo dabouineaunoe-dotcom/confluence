@@ -1,0 +1,30 @@
+{
+ "id": "124649491",
+ "type": "page",
+ "title": "Attribution des rôles aux groupes/niveaux",
+ "spaceId": "458757",
+ "created": "2026-08-28T08:58:47.333Z",
+ "updated": "2026-08-28T09:11:54.205Z",
+ "version": 1,
+ "author": "Ahmed Oreiqat",
+ "authorId": "712020:47ac4930-bd73-47d5-b809-1a8a7238fdc4",
+ "contentState": null,
+ "titleEmoji": null,
+ "ancestors": [
+  {
+   "id": "458918",
+   "type": "page",
+   "title": "Kirving"
+  },
+  {
+   "id": "622596",
+   "type": "folder",
+   "title": "2. Visiativ PLM"
+  },
+  {
+   "id": "21889044",
+   "type": "folder",
+   "title": "KBs VPLM"
+  }
+ ]
+}

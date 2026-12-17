@@ -1,0 +1,30 @@
+{
+ "id": "180846595",
+ "type": "page",
+ "title": "KCafé n°4 - 07/03/2025",
+ "spaceId": "458757",
+ "created": "2026-11-20T12:49:46.844Z",
+ "updated": "2026-11-20T12:49:46.844Z",
+ "version": 1,
+ "author": "Noé Dabouineau",
+ "authorId": "712020:508b6975-73a5-45d6-9e6b-c4ae7e1a7cf7",
+ "contentState": null,
+ "titleEmoji": null,
+ "ancestors": [
+  {
+   "id": "458918",
+   "type": "page",
+   "title": "Kirving"
+  },
+  {
+   "id": "180912129",
+   "type": "folder",
+   "title": "Évènements"
+  },
+  {
+   "id": "180977665",
+   "type": "folder",
+   "title": "KCafé"
+  }
+ ]
+}

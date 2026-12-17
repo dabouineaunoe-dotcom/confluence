@@ -1,0 +1,30 @@
+{
+ "id": "180944918",
+ "type": "page",
+ "title": "[KB - Audros/VPLM] Erreurs de chargement / téléchargement de fichiers liées à la réplication multi-sites (DEC Group - 00233285 / 00233287 / 00233673)",
+ "spaceId": "458757",
+ "created": "2026-11-20T15:26:16.845Z",
+ "updated": "2026-11-20T15:26:16.845Z",
+ "version": 1,
+ "author": "Noé Dabouineau",
+ "authorId": "712020:508b6975-73a5-45d6-9e6b-c4ae7e1a7cf7",
+ "contentState": null,
+ "titleEmoji": null,
+ "ancestors": [
+  {
+   "id": "458918",
+   "type": "page",
+   "title": "Kirving"
+  },
+  {
+   "id": "164142",
+   "type": "folder",
+   "title": "7. Base de connaissance"
+  },
+  {
+   "id": "12222477",
+   "type": "folder",
+   "title": "Audros - PLM"
+  }
+ ]
+}

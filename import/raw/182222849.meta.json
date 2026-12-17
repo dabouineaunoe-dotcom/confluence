@@ -1,0 +1,30 @@
+{
+ "id": "182222849",
+ "type": "page",
+ "title": "2026 - SEPEM",
+ "spaceId": "458757",
+ "created": "2026-11-24T15:05:36.646Z",
+ "updated": "2026-12-07T12:41:35.081Z",
+ "version": 13,
+ "author": "Robin Moineau",
+ "authorId": "712020:3566431a-a0ce-4981-9439-6e6f1faa21e1",
+ "contentState": null,
+ "titleEmoji": null,
+ "ancestors": [
+  {
+   "id": "458918",
+   "type": "page",
+   "title": "Kirving"
+  },
+  {
+   "id": "28082178",
+   "type": "folder",
+   "title": "9. Dvp commercial"
+  },
+  {
+   "id": "167673859",
+   "type": "folder",
+   "title": "Salons"
+  }
+ ]
+}

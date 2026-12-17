@@ -1,0 +1,40 @@
+{
+ "id": "173015042",
+ "type": "live_doc",
+ "title": "Ticket #241039 : Analyse d'impact - Interface documentaire SAP",
+ "spaceId": "458757",
+ "created": "2026-11-04T13:00:38.817Z",
+ "updated": "2026-12-17T14:17:10.825Z",
+ "version": 1,
+ "author": "Noé Dabouineau",
+ "authorId": "712020:61efd9ca-775a-46a1-9a81-985d1fbccf0a",
+ "contentState": null,
+ "titleEmoji": null,
+ "ancestors": [
+  {
+   "id": "458918",
+   "type": "page",
+   "title": "Kirving"
+  },
+  {
+   "id": "458963",
+   "type": "folder",
+   "title": "5. Référentiels client"
+  },
+  {
+   "id": "12058722",
+   "type": "folder",
+   "title": "VCA"
+  },
+  {
+   "id": "101482498",
+   "type": "folder",
+   "title": "Projet Orion"
+  },
+  {
+   "id": "159809537",
+   "type": "folder",
+   "title": "Orion - Sprint 3"
+  }
+ ]
+}

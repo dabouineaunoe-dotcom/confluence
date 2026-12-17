@@ -1,0 +1,30 @@
+{
+ "id": "12648493",
+ "type": "page",
+ "title": "Total des enregistrements présents dans toutes les tables Audros",
+ "spaceId": "458757",
+ "created": "2026-02-17T07:58:12.015Z",
+ "updated": "2026-02-17T07:58:30.142Z",
+ "version": 1,
+ "author": "Robin Moineau",
+ "authorId": "712020:3566431a-a0ce-4981-9439-6e6f1faa21e1",
+ "contentState": "Prêt à être revu",
+ "titleEmoji": null,
+ "ancestors": [
+  {
+   "id": "458918",
+   "type": "page",
+   "title": "Kirving"
+  },
+  {
+   "id": "12615681",
+   "type": "folder",
+   "title": "99. Archive"
+  },
+  {
+   "id": "12582949",
+   "type": "folder",
+   "title": "Requêtes MS-SQL Server"
+  }
+ ]
+}

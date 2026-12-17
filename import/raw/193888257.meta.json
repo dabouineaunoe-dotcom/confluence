@@ -1,0 +1,40 @@
+{
+  "id": "193888257",
+  "type": "page",
+  "title": "2026.12.14 - Point hebdo KAD4",
+  "spaceId": "458757",
+  "created": "2026-12-14T09:13:32.846Z",
+  "updated": "2026-12-14T09:28:18.738Z",
+  "version": 1,
+  "author": "Noé Dabouineau",
+  "authorId": "712020:508b6975-73a5-45d6-9e6b-c4ae7e1a7cf7",
+  "contentState": "Vérifiée",
+  "titleEmoji": null,
+  "ancestors": [
+    {
+      "id": "458918",
+      "type": "page",
+      "title": "Kirving"
+    },
+    {
+      "id": "557219",
+      "type": "folder",
+      "title": "3. Dév. Applications"
+    },
+    {
+      "id": "24674365",
+      "type": "folder",
+      "title": "Projets Apps"
+    },
+    {
+      "id": "11436077",
+      "type": "folder",
+      "title": "KAD4ALL"
+    },
+    {
+      "id": "23429124",
+      "type": "folder",
+      "title": "CRs KAD4ALL"
+    }
+  ]
+}

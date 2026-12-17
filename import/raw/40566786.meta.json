@@ -1,0 +1,30 @@
+{
+ "id": "40566786",
+ "type": "page",
+ "title": "Fiche client - Euro Jabelmann",
+ "spaceId": "458757",
+ "created": "2026-04-02T10:54:55.031Z",
+ "updated": "2026-04-02T11:00:31.779Z",
+ "version": 1,
+ "author": "Haitam Kebbal",
+ "authorId": "712020:1fe43046-550b-4d9b-9efd-a9d10cd1d8e2",
+ "contentState": "En cours",
+ "titleEmoji": null,
+ "ancestors": [
+  {
+   "id": "458918",
+   "type": "page",
+   "title": "Kirving"
+  },
+  {
+   "id": "458963",
+   "type": "folder",
+   "title": "5. Référentiels client"
+  },
+  {
+   "id": "40697857",
+   "type": "folder",
+   "title": "Euro Jabelmann - VISIATIV"
+  }
+ ]
+}

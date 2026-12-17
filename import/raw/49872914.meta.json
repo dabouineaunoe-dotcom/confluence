@@ -1,0 +1,35 @@
+{
+ "id": "49872914",
+ "type": "page",
+ "title": "Cibles Mountain Planet",
+ "spaceId": "458757",
+ "created": "2026-04-17T09:44:11.361Z",
+ "updated": "2026-04-22T12:47:53.666Z",
+ "version": 6,
+ "author": "Robin Moineau",
+ "authorId": "712020:3566431a-a0ce-4981-9439-6e6f1faa21e1",
+ "contentState": "Brouillon",
+ "titleEmoji": null,
+ "ancestors": [
+  {
+   "id": "458918",
+   "type": "page",
+   "title": "Kirving"
+  },
+  {
+   "id": "28082178",
+   "type": "folder",
+   "title": "9. Dvp commercial"
+  },
+  {
+   "id": "167673859",
+   "type": "folder",
+   "title": "Salons"
+  },
+  {
+   "id": "189726743",
+   "type": "folder",
+   "title": "2026 - Mountain Planet"
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "id": "26837102",
+ "type": "page",
+ "title": "Dans les Apps, l'affichage de la structure ne fonctionne pas",
+ "spaceId": "458757",
+ "created": "2026-03-16T12:15:27.110Z",
+ "updated": "2026-03-24T13:24:43.151Z",
+ "version": 2,
+ "author": "Loïc Meyer",
+ "authorId": "712020:3566431a-a0ce-4981-9439-6e6f1faa21e1",
+ "contentState": "Vérifiée",
+ "titleEmoji": null,
+ "ancestors": [
+  {
+   "id": "458918",
+   "type": "page",
+   "title": "Kirving"
+  },
+  {
+   "id": "622596",
+   "type": "folder",
+   "title": "2. Visiativ PLM"
+  },
+  {
+   "id": "21889044",
+   "type": "folder",
+   "title": "KBs VPLM"
+  }
+ ]
+}
