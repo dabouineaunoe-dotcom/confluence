@@ -7,7 +7,7 @@
 <meta name="claude:search" content="Wiki d'équipe Kirving inspiré de Confluence. On y cherche, parcourt et rédige des pages : accueil par rayons, collections (base de connaissance, tickets, réunions, clients, formations) avec lecteur côte à côte, explorateur en colonnes, recherche avec aperçu, éditeur riche avec menu slash et modèles, commentaires, historique et corbeille. En-tête bleu profond, accents orange, tuiles de couleur, typographie Montserrat et Inter.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@700;800&family=Sora:wght@800&display=swap" rel="stylesheet">
 <style>
 /*__CSS__*/
 </style>
@@ -16,7 +16,7 @@
 <div id="app">
 <header id="hdr">
   <div class="hrow">
-    <a class="brand" href="#home" aria-label="Kirving Wiki, accueil"><svg class="logo" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="10" fill="#fff"/><rect x="8.5" y="8" width="7" height="24" rx="2" fill="#006ca3"/><path d="M18.5 19.6 26.2 8.9a2 2 0 0 1 1.6-.9h4.6a1 1 0 0 1 .8 1.6l-8.6 12.1z" fill="#c07229"/><path d="m21.2 22.9 4.6-6.4 8 13.9a1 1 0 0 1-.9 1.6h-5a2 2 0 0 1-1.7-1z" fill="#006ca3"/></svg><b>Kirving</b><small>wiki</small></a>
+    <a class="brand" href="#home" aria-label="Kirving Wiki, accueil"><b class="kmark">KIRVING<i>.</i></b><small>wiki</small></a>
     <button class="omni" id="open-pal" type="button"><svg class="i s" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg><span>Rechercher une page, un ticket, un client…</span><kbd>Ctrl K</kbd></button>
     <span class="me" id="me"><span class="dot off"></span><span>Connexion…</span></span>
     <button class="btn o" type="button" data-act="create"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="M12 5v14"/></svg><span class="lb">Créer</span></button>
@@ -25,7 +25,7 @@
 </header>
 <main id="main">
   <i id="prog" aria-hidden="true"></i>
-  <div id="view"><div class="load"><svg class="logo" style="width:56px;height:56px" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="10" fill="#006ca3"/><rect x="8.5" y="8" width="7" height="24" rx="2" fill="#fff"/><path d="M18.5 19.6 26.2 8.9a2 2 0 0 1 1.6-.9h4.6a1 1 0 0 1 .8 1.6l-8.6 12.1z" fill="#f3a55f"/><path d="m21.2 22.9 4.6-6.4 8 13.9a1 1 0 0 1-.9 1.6h-5a2 2 0 0 1-1.7-1z" fill="#fff"/></svg><h2>Chargement du wiki</h2><p id="ldt" style="color:var(--mut);margin:0">Récupération des pages…</p><div class="bar"><i id="ldb"></i></div></div></div>
+  <div id="view"><div class="load"><b class="kmark big">KIRVING<i>.</i></b><h2>Chargement du wiki</h2><p id="ldt" style="color:var(--mut);margin:0">Récupération des pages…</p><div class="bar"><i id="ldb"></i></div></div></div>
 </main>
 </div>
 <div class="ov" id="ov" hidden></div>
