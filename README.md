@@ -8,23 +8,38 @@ tableaux blancs, arborescence, auteurs, dates, statuts) est importé dans `data/
 
 ## Fonctionnalités
 
-- **Espaces** : création, couleur, description ; espace Kirving et espaces personnels importés.
-- **Arborescence** de pages et dossiers dans la barre latérale, sous-pages, déplacement, duplication.
+Accéder au contenu :
+
+- **Accueil par rayons** : chaque grand dossier est une porte colorée qui affiche ses dernières
+  pages et ses sous-dossiers ; activité récente, clients et création rapide en dessous.
+- **Collections automatiques** : base de connaissance, tickets, réunions, formations et
+  documentation sont reconnus d'après le titre et l'emplacement des pages. Chaque collection
+  s'ouvre en liste + lecteur côte à côte, avec filtre par mot-clé, par client ou par série
+  de réunions, et navigation au clavier (`↑` `↓` ou `j` `k`, `Entrée` pour ouvrir).
+- **Clients** : une page par client rassemble sa fiche, ses tickets, ses articles et ses
+  comptes rendus, où qu'ils soient rangés.
+- **Explorateur en colonnes** : l'arborescence se parcourt colonne par colonne, avec l'aperçu
+  de la page sélectionnée à droite.
+- **Recherche rapide avec aperçu** (`Ctrl K` ou `/`) : pages, clients, sections et actions,
+  et recherche plein texte sans tenir compte des accents.
+- **Lecture** : pages voisines du dossier à gauche, sommaire à droite, précédent / suivant,
+  « aussi sur ce client », barre de progression.
+
+Créer et modifier :
+
 - **Éditeur riche** : titres, gras/italique/souligné/barré, code, listes, listes de tâches,
   tableaux (ajout/suppression de lignes et colonnes), panneaux info / note / avertissement /
   succès / erreur, blocs de code, citations, sections repliables, statuts colorés, date,
   sommaire automatique, liens vers des pages du wiki, images (copier-coller ou import).
-- **Menu « / »** pour insérer un bloc, et raccourcis Markdown (`#`, `##`, `-`, `1.`, `[]`, `>`, ```` ``` ````).
+- **Menu « / »** pour insérer un bloc, et raccourcis Markdown (`#`, `##`, `-`, `1.`, `[]`, `>`).
 - **Modèles Kirving** : compte rendu de réunion, fiche ticket (format Kirving avec déploiement),
   article de base de connaissance, fiche client, formation, documentation technique, décision.
-- **Recherche plein texte** (titres, contenu, étiquettes, sans tenir compte des accents) avec
-  filtres par espace et type, et palette rapide `Ctrl K` / `/`.
-- **Commentaires**, **historique des versions** (voir, restaurer), **corbeille** (restaurer).
-- Favoris, pages récentes, sommaire latéral, brouillons enregistrés automatiquement.
-- Statut, étiquettes et icône de page. Lien « Ouvrir dans Confluence » pour chaque page importée.
+- Espaces, dossiers, sous-pages, déplacement, duplication, statut, étiquettes, icône de page.
+- **Commentaires**, **historique des versions** (voir, restaurer), **corbeille** (restaurer),
+  favoris, brouillons enregistrés automatiquement.
 - Thème clair et sombre, responsive (téléphone, tablette, bureau).
 
-Raccourcis : `Ctrl K` recherche · `E` modifier la page · `Ctrl S` publier · `Ctrl K` dans l'éditeur : lien.
+Raccourcis : `Ctrl K` recherche · `E` modifier la page · `Ctrl S` publier.
 
 ## Lancer en local
 
@@ -45,9 +60,11 @@ Dans la version artefact Claude, elles sont partagées en temps réel entre les 
 | Chemin | Rôle |
 | --- | --- |
 | `index.html` | application générée (ne pas modifier à la main) |
-| `src/app.html` | source de l'application (HTML, CSS, JS) |
+| `src/shell.html` | squelette HTML de l'application |
+| `src/css/` | styles (base, composants, vues) |
+| `src/js/` | code : données, vues, éditeur, fenêtres, navigation, actions |
 | `data/seed.json` | contenu Confluence importé |
-| `build/build.py` | convertit l'export Confluence en `data/seed.json` et génère `index.html` |
+| `build/build.py` | convertit l'export Confluence en `data/seed.json` et assemble `src/` en `index.html` |
 | `build/icons.json` | icônes (Lucide, licence ISC) |
 | `import/` | export brut Confluence : inventaire, Markdown et métadonnées de chaque page |
 

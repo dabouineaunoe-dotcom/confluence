@@ -3,7 +3,7 @@
 
 1. Convertit l'export Confluence (import/inventory.json, import/raw/*.md|.meta.json,
    import/ancestors_other.json) en data/seed.json.
-2. Injecte les icônes dans src/app.html et écrit index.html.
+2. Assemble src/shell.html, src/css/*.css et src/js/*.js en index.html.
 
 Usage : python3 build/build.py
 """
@@ -89,7 +89,7 @@ def main():
             'emoji': emoji(meta.get('titleEmoji')), 'html': h, 'excerpt': ex,
             'status': meta.get('contentState') or '', 'labels': [],
             'author': meta.get('author') or '', 'created': meta.get('created') or '',
-            'updated': meta.get('updated') or it.get('lastModified') or '',
+            'updated': it.get('lastModified') or meta.get('updated') or '',
             'version': meta.get('version') or 1, 'src': it.get('url') or '',
         }
         if i in CF_HOME_PAGES:
@@ -107,12 +107,14 @@ def main():
     print('seed: %d éléments, %d documents sans contenu, %.1f Mo' % (len(nodes), missing, os.path.getsize(os.path.join(ROOT, 'data', 'seed.json')) / 1048576))
 
     icons = load(os.path.join(ROOT, 'build', 'icons.json'), {})
-    src = open(os.path.join(ROOT, 'src', 'app.html'), encoding='utf-8').read()
-    out = src.replace('__ICONS__', json.dumps(icons, separators=(',', ':')).replace('<', '\\u003c'))
+    rd = lambda p: open(p, encoding='utf-8').read()
+    css = '\n'.join(rd(f) for f in sorted(glob.glob(os.path.join(ROOT, 'src', 'css', '*.css'))))
+    js = '\n'.join(rd(f) for f in sorted(glob.glob(os.path.join(ROOT, 'src', 'js', '*.js'))))
+    js = js.replace('__ICONS__', json.dumps(icons, separators=(',', ':')).replace('<', '\\u003c'))
+    out = rd(os.path.join(ROOT, 'src', 'shell.html')).replace('/*__CSS__*/', css).replace('/*__JS__*/', js)
     with open(os.path.join(ROOT, 'index.html'), 'w', encoding='utf-8') as f:
         f.write(out)
     print('index.html: %.0f Ko' % (len(out.encode()) / 1024))
-
 
 if __name__ == '__main__':
     main()
